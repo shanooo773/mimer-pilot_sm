@@ -1,0 +1,17 @@
+# Virtual environments & Python bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large datasets
+data/
+data_lcc/
+LCC-FASD/
+
+# Unrelated personal outreach files
+outreach/
+
+# OS files
+.DS_Store
+Thumbs.db
