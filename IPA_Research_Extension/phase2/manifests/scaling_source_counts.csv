@@ -1,0 +1,5 @@
+level,requested_sources,source_images,genuine,spoof,distinct_decoded_images,filename_ids,identity_components,planned_normal_classifier_samples
+B0,800,800,452,348,800,79,78,400
+B1,1600,1600,800,800,1600,79,78,818
+B2,3200,3200,972,2228,3198,79,78,1616
+B3,6625,6625,972,5653,6610,79,78,3325

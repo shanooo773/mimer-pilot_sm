@@ -1,0 +1,10 @@
+{
+  "configuration": "image_all",
+  "cpu_threads": 2,
+  "experiment": "A",
+  "historical_metrics_csv": "/kaggle/working/ipa_baseline/source_ljascia4/reference_metrics/lcc_fasd_image.csv",
+  "output_dir": "/kaggle/working/ipa_baseline/runs/20261221T132028Z_8811d018/experiment_A/image_all",
+  "paired_partition_csv": "<temporary partition CSV>",
+  "paired_partition_sha256": "7c62162ec9cf878d28e1ea7314a27f1c585d42c5f968ca75d5fb83cb1a9fc095",
+  "paired_root": "<temporary paired images>"
+}

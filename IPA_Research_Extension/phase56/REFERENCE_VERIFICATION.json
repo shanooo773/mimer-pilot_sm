@@ -1,0 +1,14 @@
+{
+  "supplied_reference": {
+    "before_acer_pct": 29.87,
+    "after_acer_pct": 16.56,
+    "after_apcer_pct": 17.54,
+    "after_bpcer_pct": 15.57,
+    "after_balanced_accuracy_pct": 83.44,
+    "after_retake_rate_pct": 70.88,
+    "approximate_model_kb": 52.43
+  },
+  "saved_compatible_F1_D1_artifacts_available_locally": false,
+  "verified": false,
+  "note": "No compatible completed Phase 3/4 export is present in the local project. Historical older-partition models are not silently reused. Notebook verifies compatible artifacts or reproduces Color LBP once."
+}

@@ -1,0 +1,30 @@
+{
+  "calibration_seconds": 0.003272623999919233,
+  "classifier_training_components": 78,
+  "classifier_training_samples": 818,
+  "classifier_unique_initial_sources": 813,
+  "cpu_threads": 2,
+  "distinct_decoded_images": 1600,
+  "feature_matrix_bytes": 3474864,
+  "genuine_sources": 800,
+  "haar_detection_used": false,
+  "identity_components": 78,
+  "inference_wall_seconds": 20.290836219999846,
+  "latency_scope": "Original complete predict_image / predict_with_optional_retake timers including preprocessing/LBP; disk reads excluded, no warmup.",
+  "level": "B1",
+  "memory": {
+    "peak_method": "getrusage(RUSAGE_SELF).ru_maxrss (converted to bytes)",
+    "peak_rss_bytes": 664436736,
+    "rss_bytes": 293277696
+  },
+  "model_size_bytes": 18415,
+  "pre_cropped": true,
+  "preparation_and_cache_seconds": 67.42919060099985,
+  "selected_c": 0.005,
+  "source_images": 1600,
+  "spoof_sources": 800,
+  "training_cpu_seconds": 7.566560120999995,
+  "training_duration_seconds": 7.569178277999981,
+  "unique_sources_used": 1600,
+  "worker_wall_seconds": 97.41830257799984
+}

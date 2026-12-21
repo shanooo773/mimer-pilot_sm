@@ -1,0 +1,14 @@
+{
+  "supplied_phase3_F1": {
+    "after_balanced_accuracy_pct": 83.44,
+    "after_apcer_pct": 17.54,
+    "after_bpcer_pct": 15.57,
+    "before_acer_pct": 29.87,
+    "after_acer_pct": 16.56,
+    "approximate_complete_latency_ms": 22.69,
+    "approximate_model_kb": 52.43
+  },
+  "saved_artifacts_available_locally": false,
+  "verified_performance": false,
+  "note": "No compatible completed Phase 3 F0/F1 run is present locally. Saved artifacts are checked when attached; otherwise reproducible references run. Supplied numbers are not saved evidence."
+}

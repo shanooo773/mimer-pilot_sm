@@ -1,0 +1,85 @@
+[
+  {
+    "notebook": "IPA_Kaggle_Baseline.ipynb",
+    "private_overlay_required": [
+      "protocols/lcc_baseline_v1_holdout_keys.csv",
+      "protocols/lcc_baseline_v1_sources.csv"
+    ]
+  },
+  {
+    "notebook": "IPA_Kaggle_CNN_Comparison.ipynb",
+    "private_overlay_required": [
+      "protocols/lcc_baseline_v1_holdout_keys.csv",
+      "protocols/lcc_baseline_v1_sources.csv",
+      "phase2/manifests/B0_training_sources.csv",
+      "phase2/manifests/B1_training_sources.csv",
+      "phase2/manifests/B2_training_sources.csv",
+      "phase2/manifests/B3_training_sources.csv",
+      "phase2/manifests/eligibility_report.json",
+      "phase2/manifests/frozen_validation_sources.csv",
+      "phase2/manifests/frozen_validation_trials.csv",
+      "phase2/manifests/historical_pair_trace.csv",
+      "phase2/manifests/planning_evidence.json",
+      "phase2/manifests/pool_eligibility.csv",
+      "phase4/PREEXISTING_FREEZE_SHA256.json",
+      "phase4/REFERENCE_VERIFICATION.json"
+    ]
+  },
+  {
+    "notebook": "IPA_Kaggle_Data_Scaling.ipynb",
+    "private_overlay_required": [
+      "phase2/BASELINE_FREEZE_SHA256.json",
+      "protocols/lcc_baseline_v1_holdout_keys.csv",
+      "protocols/lcc_baseline_v1_sources.csv",
+      "phase2/manifests/B0_training_sources.csv",
+      "phase2/manifests/B1_training_sources.csv",
+      "phase2/manifests/B2_training_sources.csv",
+      "phase2/manifests/B3_training_sources.csv",
+      "phase2/manifests/eligibility_report.json",
+      "phase2/manifests/frozen_validation_sources.csv",
+      "phase2/manifests/frozen_validation_trials.csv",
+      "phase2/manifests/historical_pair_trace.csv",
+      "phase2/manifests/planning_evidence.json",
+      "phase2/manifests/pool_eligibility.csv",
+      "phase2/SOFTWARE_VALIDATION.json"
+    ]
+  },
+  {
+    "notebook": "IPA_Kaggle_Feature_Comparison.ipynb",
+    "private_overlay_required": [
+      "protocols/lcc_baseline_v1_holdout_keys.csv",
+      "protocols/lcc_baseline_v1_sources.csv",
+      "phase2/manifests/B0_training_sources.csv",
+      "phase2/manifests/B1_training_sources.csv",
+      "phase2/manifests/B2_training_sources.csv",
+      "phase2/manifests/B3_training_sources.csv",
+      "phase2/manifests/eligibility_report.json",
+      "phase2/manifests/frozen_validation_sources.csv",
+      "phase2/manifests/frozen_validation_trials.csv",
+      "phase2/manifests/historical_pair_trace.csv",
+      "phase2/manifests/planning_evidence.json",
+      "phase2/manifests/pool_eligibility.csv",
+      "phase3/PREEXISTING_FREEZE_SHA256.json",
+      "phase3/REFERENCE_VERIFICATION.json"
+    ]
+  },
+  {
+    "notebook": "IPA_Kaggle_Retake_Optimization.ipynb",
+    "private_overlay_required": [
+      "protocols/lcc_baseline_v1_holdout_keys.csv",
+      "protocols/lcc_baseline_v1_sources.csv",
+      "phase2/manifests/B0_training_sources.csv",
+      "phase2/manifests/B1_training_sources.csv",
+      "phase2/manifests/B2_training_sources.csv",
+      "phase2/manifests/B3_training_sources.csv",
+      "phase2/manifests/eligibility_report.json",
+      "phase2/manifests/frozen_validation_sources.csv",
+      "phase2/manifests/frozen_validation_trials.csv",
+      "phase2/manifests/historical_pair_trace.csv",
+      "phase2/manifests/planning_evidence.json",
+      "phase2/manifests/pool_eligibility.csv",
+      "phase56/PREEXISTING_FREEZE_SHA256.json",
+      "phase56/REFERENCE_VERIFICATION.json"
+    ]
+  }
+]

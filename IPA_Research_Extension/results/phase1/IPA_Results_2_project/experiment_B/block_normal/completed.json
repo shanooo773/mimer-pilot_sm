@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "calibration.json": "3040c735ab4686073d734c16ed5541fd637cfbda3542907194c6b79262fa7b6b",
+    "comparison_plot.png": "66b9920967ee546505dfba3f04554b6f9b82eb904bffba58688ab7acee980a8e",
+    "configuration.json": "0e41cf0083e994f9397a11f29b58a5f2b9a88993c2ec90e097905c2575347597",
+    "confusion_matrices.csv": "cca0398fd890ede496c9d84cd51de24d009968fc55fee4320952fe34e4cc3134",
+    "confusion_matrices_plot.png": "ba14b9528b98e5303d8e7369db497a55400b0f55e8b95d9ee0476bda0ec24e69",
+    "inner_cv_membership.csv": "592d42990373631182432dbf3fd015a15c7ed07099f1e3cc5f6a84af037b916b",
+    "metrics_detailed.csv": "8eb03e03828143c029a84be83baa66640206d77aa3b1c685eb4c2c69779f1dd0",
+    "metrics_summary.csv": "1a3fe947ef29594fd7e609ca0e1fdb5ee0df2379fe40b3cc76221d1443b7d310",
+    "replay_svm.joblib": "165b82c23712113edc07cdc2567453231ed912d73f63e5c23745f97c1d2bbcbb",
+    "resources.json": "f501b8e15bac0e2f3a188791d60c099ebee6c4d95dcc7b8d44351841ecb8c4ae",
+    "trial_decisions.csv": "0f5059e3b7783cc24dc2f1d46d636b33b5a2328e60097147dc83e7af39838d5a",
+    "worker.log": "1bbe8eb802111eb4bb2359700a23b5c7c17547f58e1b649c03bd2eb16dc61241"
+  },
+  "configuration": "block_normal",
+  "context_key": "6d7e7fee23c9b5415608e6ac8a64d65034aeddbdf30172e4a66dacb18aab7b32",
+  "experiment": "B"
+}

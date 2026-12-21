@@ -1,0 +1,27 @@
+{
+  "allow_cuda": true,
+  "context": "1fefe3de72d3b2ca2b38a1416923205bb21fef41afd7cf11bef8e3859efb8496",
+  "data_cache": "/kaggle/working/ipa_cnn_comparison/cache/84d4b0a2a6eeb980dedc3072c5e1cfb5ae27c9abc8d84d6cd65a39f4e4d3f6e1",
+  "final_evaluation": false,
+  "frozen_pairs": "/kaggle/working/ipa_cnn_comparison/cache/frozen_B_0b281a3eac26186a",
+  "name": "D2_seed42",
+  "output_dir": "/kaggle/working/ipa_cnn_comparison/runs/20261221T180954Z_fb007098/D2_seed42",
+  "phase3_dir": null,
+  "project": "/kaggle/working/ipa_cnn_comparison/cnn_source_rf8g_d9h",
+  "run_dir": "/kaggle/working/ipa_cnn_comparison/runs/20261221T180954Z_fb007098",
+  "seed": 42,
+  "settings": {
+    "batch_size": 32,
+    "export_every_epochs": 5,
+    "folds": 3,
+    "inner_stop_fraction": 0.2,
+    "learning_rate": 0.001,
+    "maximum_epochs": 50,
+    "optimizer": "AdamW",
+    "patience": 8,
+    "split_seed": 42,
+    "weight_decay": 0.0001
+  },
+  "warmup": 20,
+  "zip_path": "/kaggle/working/IPA_CNN_Comparison_Results.zip"
+}

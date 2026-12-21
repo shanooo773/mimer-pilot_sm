@@ -1,0 +1,26 @@
+{
+  "resolution": [
+    128,
+    128
+  ],
+  "grayscale": "Original OpenCV BGR2GRAY before resize; pre_cropped=True",
+  "brightness": "Mean uint8 grayscale intensity",
+  "sharpness": "Variance of cv2.Laplacian(gray, CV_64F)",
+  "contrast": "Population grayscale intensity standard deviation, ddof=0",
+  "underexposed_pct": "100 * fraction of pixels <=20",
+  "overexposed_pct": "100 * fraction of pixels >=235",
+  "tenengrad": "Mean(Sobel_x^2 + Sobel_y^2), CV_64F, ksize=3; no gradient threshold",
+  "exposure_cutoffs_fixed_before_data": [
+    20,
+    235
+  ],
+  "normalization_fit": "Normal-condition training initial images only",
+  "directions": [
+    "higher better",
+    "higher better",
+    "higher better",
+    "lower better",
+    "lower better",
+    "higher better"
+  ]
+}

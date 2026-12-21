@@ -1,0 +1,27 @@
+{
+  "artifacts": {
+    "auc.csv": "14fe1b4da3a7cf201a35f4c4f12c673439f83d2bbac648fd9ae46fd109731723",
+    "calibration.json": "f8504d6d9939640de786392f198da1014561f0f8471621d182fb6e6710ec95d6",
+    "comparison_plot.png": "5879949b5701cc5e05e16d97068f8ea35715c4ff576a4ca84b8c7d318c0537ba",
+    "configuration.json": "523c122412b1d62e652301f1d3e9f8a5100b4c505c4bbd6fd501fc2d90266eb4",
+    "confusion_matrices.csv": "f05fd374fce039afc4ebb620a44d84b0655d165f4fa8a4fe279023a2b59aac75",
+    "confusion_matrices_plot.png": "32abe5454dfc04967ea4181e2ae57601c7c0e49842400530798a72b48127a073",
+    "det_curves.csv": "f241b20de4b39ca4d10e8949dab9277e7f537d9428ed9a99c44072fb36aaa358",
+    "det_plot.png": "f49a8275b536033161762277f574f4490c7f9a97b42f8560545a9678d3027230",
+    "execution_progress.csv": "f2fc4ff0b325527678202001c948f77eea8e81ae0ff1500ae99b51659ee23f4f",
+    "inner_cv_membership.csv": "372a7b6856da29f008b83ded205bbb28cea4e9ced12db4609f8d0e1b06da8af8",
+    "latency_summary.csv": "2f825357677d1a0277fdeef653e959a71eebd46ed2bf1fad77f7e630e3f16273",
+    "latency_trials.csv": "15446957ca75fc085284f7c4cbca3c81cfc77cfda8077ad1c97064e1ce374d5d",
+    "metrics_detailed.csv": "86303fd9bf7690b1d571ac914109a9eec0847a98b6c0b6f1838611e3b2dabdae",
+    "metrics_summary.csv": "b67df99f4a8391bb9a49f5033abc10379a6fdf1e194eda14e0ae956bb7e2e482",
+    "reference_provenance.json": "2422d30e93de2234c05fbe8fa349294bfcbece34f2dc993fbc428b9e0cbe1a84",
+    "replay_svm.joblib": "56c11e60093e73d24fd689a54853258d214dde79417961b510f21c06f3a32a7c",
+    "resources.json": "64a91c6177849876e6e41871b7397ae489d79590be3a0e5794da5b3732b5dc56",
+    "roc_tradeoff_plot.png": "46bc6fa4bd01c549b791beab91bef767743843cd7f7c2743536b076e6b6a9663",
+    "roc_tradeoffs.csv": "3bfeeebe789bb77db55cf6af8e51fff3222b7efed635cf6d316c9c2a2cbbbed1",
+    "trial_decisions.csv": "a9e0e09d4fde9825c43887aaa8d81285fa971d88921748ac7babaa5c0056b891",
+    "worker.log": "2da6189d617abee4dcb3f8d0e1b818c02d30ddb9acb6022d0047b222fa6be6a2"
+  },
+  "context": "1fefe3de72d3b2ca2b38a1416923205bb21fef41afd7cf11bef8e3859efb8496",
+  "name": "D0"
+}

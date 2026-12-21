@@ -1,0 +1,66 @@
+[
+  {
+    "name": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "sha256": "655313d872859d5d37860080365970842494c4edc1f72157d17dd10a423c84ca",
+    "phase": "phase4",
+    "included": 134,
+    "omitted": 144
+  },
+  {
+    "name": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "sha256": "abf50b7d725ef3513843f2a8ee70948d4a0761d0fe02830c32fa64495cd6dec3",
+    "phase": "phase2",
+    "included": 40,
+    "omitted": 79
+  },
+  {
+    "name": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "sha256": "eb1449fc0b073043a2b495bd776aa8e515890240dc13ed570e9e2f4037c5e816",
+    "phase": "phase3",
+    "included": 61,
+    "omitted": 80
+  },
+  {
+    "name": "IPA_Results (2).zip",
+    "location": "project",
+    "sha256": "09841b616e804506b351932b6ecfeebaaee53556bae83f39366fe104e2897d55",
+    "phase": "phase1",
+    "included": 62,
+    "omitted": 71
+  },
+  {
+    "name": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "sha256": "ddeb8a83b9b257735a90ede32cbd3a575ed30c57806a740aeb3d8bdd0c818059",
+    "phase": "phase56",
+    "included": 68,
+    "omitted": 138
+  },
+  {
+    "name": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "sha256": "abf50b7d725ef3513843f2a8ee70948d4a0761d0fe02830c32fa64495cd6dec3",
+    "phase": "phase2",
+    "included": 40,
+    "omitted": 79
+  },
+  {
+    "name": "IPA_Results (1).zip",
+    "location": "downloads",
+    "sha256": "beba3a342e2308d42f8226f9a837f165987694cbeb21b37226a4d69403797bcf",
+    "phase": "phase1",
+    "included": 2,
+    "omitted": 27
+  },
+  {
+    "name": "IPA_Results.zip",
+    "location": "downloads",
+    "sha256": "59e8c312a088ae9c69e14a171ef094c86fc475540ad27b78a3b2d7e9b8d2d6c4",
+    "phase": "phase1",
+    "included": 2,
+    "omitted": 20
+  }
+]

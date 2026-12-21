@@ -1,0 +1,9 @@
+condition,method,n_trials,apcer_pct,bpcer_pct,acer_pct,live_retry_rate_pct,avg_time_ms
+normal_light,Baseline (No Retake),285,81.2,14.47,47.84,0.0,6.083
+normal_light,One Optional Retake,285,79.7,14.47,47.09,15.79,6.674
+dim_light,Baseline (No Retake),285,17.29,68.42,42.86,0.0,6.081
+dim_light,One Optional Retake,285,72.18,21.05,46.62,100.0,7.795
+mild_blur,Baseline (No Retake),285,74.44,17.11,45.77,0.0,6.109
+mild_blur,One Optional Retake,285,78.2,16.45,47.32,79.61,7.503
+overall,Baseline (No Retake),855,57.64,33.33,45.49,0.0,6.091
+overall,One Optional Retake,855,76.69,17.32,47.01,65.13,7.324

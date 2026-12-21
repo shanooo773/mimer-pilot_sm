@@ -1,0 +1,2 @@
+epoch,training_loss,training_acer_pct,inner_validation_loss,inner_validation_acer_pct,inner_validation_balanced_accuracy_pct,epoch_seconds
+1,0.6725154313065901,41.30738110964333,,,,0.4564771179998388

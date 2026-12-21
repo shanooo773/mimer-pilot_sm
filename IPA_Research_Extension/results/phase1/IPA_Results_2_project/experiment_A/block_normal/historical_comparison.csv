@@ -1,0 +1,9 @@
+condition,method,n_trials_reproduced,apcer_pct_reproduced,bpcer_pct_reproduced,acer_pct_reproduced,live_retry_rate_pct_reproduced,avg_time_ms_reproduced,n_trials_historical,apcer_pct_historical,bpcer_pct_historical,acer_pct_historical,live_retry_rate_pct_historical,avg_time_ms_historical,apcer_pct_delta,bpcer_pct_delta,acer_pct_delta,n_trials_delta,live_retry_rate_pct_delta,avg_time_ms_delta
+dim_light,Baseline (No Retake),291,92.65,1.29,46.97,0.0,7.849,291,92.65,1.29,46.97,0.0,5.482,0.0,0.0,0.0,0,0.0,2.367
+dim_light,One Optional Retake,291,34.56,19.35,26.96,100.0,9.175,291,34.56,19.35,26.96,100.0,6.317,0.0,0.0,0.0,0,0.0,2.8580000000000005
+mild_blur,Baseline (No Retake),291,13.24,50.32,31.78,0.0,7.826,291,13.24,50.32,31.78,0.0,5.37,0.0,0.0,0.0,0,0.0,2.4559999999999995
+mild_blur,One Optional Retake,291,27.94,29.68,28.81,76.13,8.879,291,27.94,29.68,28.81,76.13,6.038,0.0,0.0,0.0,0,0.0,2.8409999999999993
+normal_light,Baseline (No Retake),291,25.74,19.35,22.55,0.0,7.858,291,25.74,19.35,22.55,0.0,5.33,0.0,0.0,0.0,0,0.0,2.5279999999999996
+normal_light,One Optional Retake,291,28.68,18.71,23.69,14.19,8.188,291,28.68,18.71,23.69,14.19,5.446,0.0,0.0,0.0,0,0.0,2.742000000000001
+overall,Baseline (No Retake),873,43.87,23.66,33.76,0.0,7.844,873,43.87,23.66,33.76,0.0,5.394,0.0,0.0,0.0,0,0.0,2.45
+overall,One Optional Retake,873,30.39,22.58,26.49,63.44,8.747,873,30.39,22.58,26.49,63.44,5.934,0.0,0.0,0.0,0,0.0,2.8129999999999997

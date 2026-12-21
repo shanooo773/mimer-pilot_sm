@@ -1,0 +1,79 @@
+{
+  "validation_date": "2026-12-21",
+  "timezone": "Asia/Karachi",
+  "notebook": "IPA_Kaggle_Baseline.ipynb",
+  "notebook_sha256": "79470279b43dd15e1e007ff73c6709adae6af1f689dde6aab83b7d0f5f39aade",
+  "notebook_bytes": 586592,
+  "test_command": "python -B -m unittest discover -s tests -v",
+  "tests_passed": 40,
+  "tests_failed": 0,
+  "test_duration_seconds": 111.076,
+  "environment": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "opencv": "5.0.0"
+  },
+  "checks": {
+    "notebook_schema": "passed",
+    "cell_compilation": "passed",
+    "bundled_source_checksums": "passed",
+    "bundled_source_matches_files": "passed",
+    "training_defaults": "A=True, B=True, FINAL_EVALUATION=False, FORCE_FULL_AUDIT=False, CPU_THREADS=2",
+    "synthetic_notebook_execution": "Run All training-dispatch path passes without authorization configuration or files; verify-only path also passes.",
+    "historical_parity": "original main and worker feature matrices/labels/groups/predictions match on synthetic fixtures using classifier test doubles",
+    "crash_recovery": "verified complete configurations skipped; damaged/failed configuration restarts without repeating five completed configurations",
+    "atomic_export": "repeated export succeeds; previous ZIP survives failed export; raw/scratch images excluded",
+    "authorization": "No permission flags, evidence fields, authorization file loading, blocking function or blocking calls remain in executable source.",
+    "official_scoring": "FINAL_EVALUATION=False by default; notebook has no run_official call; Python official-evaluation request rejected before fitting.",
+    "original_protocol_and_historical_files": "25 tracked files unchanged",
+    "legacy_audit_cache": "Preceding notebook cache is reused with artifact hashes and current file-state checks; no decoding on verified cache hit."
+  },
+  "preserved_sha256": {
+    "main.py": "b4d3c0a42f7fbe77ce18a273d7d9df0403e9d9f2d703f04e74599b65a505dd73",
+    "requirements.txt": "a08bde86c2ca5619877d2a75c8d054f6c26d4ef784d26d5ad4506f8caf637e63",
+    "src/prepare_lcc_fasd.py": "5fdbc23193d0b74f0e8eb51cb6465222ed0bc8503834b9f2e7c530b33c827096",
+    "src/features.py": "22d7de40a5d0900476037c62f512260d9c1204131325d86f3e9ef62f57009bde",
+    "src/model.py": "a11c7beed62ab964a7c955ad427de73c4c901e58b81f58b4949bff1acb0067f0",
+    "src/evaluate.py": "403e7b219581b6d4f83d061fc11059df6994451508069cb12a22a0bd891f1ae3",
+    "protocols/lcc_baseline_v1.json": "e520a8a32b712a5270f8d1b60e84190736a15f2f1e78ef76717f85fd0c51c3ba",
+    "protocols/lcc_baseline_v1_holdout_keys.csv": "b5468971a486af42d30bea6db26d284955c7d6779d0c31c0165816e066f8197e",
+    "protocols/lcc_baseline_v1_sources.csv": "9fa80ad820e2d802e5a0e869224bb1b2aca771cfe6d75234b075e17a16ff1b2b",
+    "outputs/comparison_plot.png": "91dee78a78e78102676bac097f48ec82fa66175c0061492e3312380180ec7b5a",
+    "outputs/lcc_fasd/comparison_plot.png": "f52b05a645cb6b852a220ee7439d1d14a2872e77623de0fd7b4494e66e04b71a",
+    "outputs/lcc_fasd/metrics_summary.csv": "11e0983b1609c6768ca2c10ec7fc870fcd00af24b5a9c095aaa11ba04b487295",
+    "outputs/lcc_fasd/replay_svm.joblib": "64dd662872c2edef491145f3d990e072af8a30ec45fe3787b9c83fc1ac47e89c",
+    "outputs/lcc_fasd/trial_decisions.csv": "880c230f4b50567a574c57ac9cd807e75062c683a33bc477b4a40ac6a77a6276",
+    "outputs/lcc_fasd_clean_train/comparison_plot.png": "6ef81f6bf026180d2bb70f26cab322aa7485943dbf4ae453a385ff9ef3029342",
+    "outputs/lcc_fasd_clean_train/metrics_summary.csv": "09c546e45f772df8dc47130bcb9359bdd71f894a748f1a15d029b3427d313c47",
+    "outputs/lcc_fasd_clean_train/replay_svm.joblib": "d4a8a1e4e298533097e15c6ca94b7d495147ea44b8d015b7ebdf299afc772337",
+    "outputs/lcc_fasd_clean_train/trial_decisions.csv": "bb06c6cd552b5a1b04ecd6c03e13d70d04bb72c1ba93192406779fcd13353111",
+    "outputs/lcc_fasd_image/comparison_plot.png": "6fc893bc86cfbe17314f7c075334e39e5efef86f91f4c3f48043b75dfc882cf9",
+    "outputs/lcc_fasd_image/metrics_summary.csv": "0d4611bcf0466dee4aea5f17ccbbb803c11fd7e34c40a8f2bd338efae1ee9297",
+    "outputs/lcc_fasd_image/replay_svm.joblib": "b4fbc51ddfcc19efb43aa7e4ad937524dadcad6274b4ca0799b34fa37d5d5ef4",
+    "outputs/lcc_fasd_image/trial_decisions.csv": "d60745cdc3fdea3301c2062519ae871fab17cbae6c65c984840262b8b4dc6aa7",
+    "outputs/metrics_summary.csv": "7e9e32d9eb224621d74214c9ffbaeeacd891cedfd4a2084c7c6e55fcbaa8ae16",
+    "outputs/replay_svm.joblib": "862adbeae45cbff88628a5986331596517e4e90544e5603242c713446c4a8828",
+    "outputs/trial_decisions.csv": "2814c0f031224257c41c6d04a81f8663a262b01d30cc18c9f51549f4760dc0be"
+  },
+  "real_dataset_training_performed": false,
+  "real_dataset_audit_performed": false,
+  "limitations": [
+    "Validation used nonbiometric images and classifier test doubles; no real LCC-FASD performance results were generated.",
+    "Kaggle CPU duration and memory depend on runtime hardware and library versions.",
+    "An interrupted individual CV/solver configuration restarts from its beginning.",
+    "Kernel restart recovery requires retained working files; a new session may need saved outputs restored."
+  ],
+  "runtime_estimate": {
+    "basis": "Unmeasured planning estimate; not a Kaggle benchmark",
+    "cached_audit_full_six_configuration_minutes": [
+      10,
+      30
+    ],
+    "first_full_audit_additional_minutes": [
+      5,
+      20
+    ]
+  },
+  "output_zip_on_kaggle": "/kaggle/working/IPA_Results.zip",
+  "change": "Custom authorization gate removed from notebook, parent/worker runners and Python entry points. Mirror license Unknown is informational only."
+}

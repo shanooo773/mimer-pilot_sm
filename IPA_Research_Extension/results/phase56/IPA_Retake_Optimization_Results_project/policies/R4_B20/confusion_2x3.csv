@@ -1,0 +1,5 @@
+condition,tn_live_correct,fp_live_rejected,genuine_inconclusive,fn_spoof_accepted,tp_spoof_rejected,spoof_inconclusive
+normal_light,127,25,0,23,110,0
+dim_light,125,27,0,39,94,0
+mild_blur,119,33,0,33,100,0
+overall,371,85,0,95,304,0

@@ -1,0 +1,248 @@
+[
+  {
+    "path": "src/cnn_model.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "8c35d47aa8cf8c4780649ecf1a290e33132bbc879c8a0d02ec2aa0cc6a76c93e"
+  },
+  {
+    "path": "src/cnn_runtime.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "2134f67796330b49e27d19b26ee02ecd80335c7f557c8db41275004d2dc24479"
+  },
+  {
+    "path": "src/cnn_training.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "cf7be792fc9be4e1104901444451522e70d2418d35bdfef9dfa3050b26e86139"
+  },
+  {
+    "path": "src/dataset_audit.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "fa9ad9005c4a878be3b9917a755e7c3f13cd4322994badc4826dcc13d4090241"
+  },
+  {
+    "path": "src/evaluate.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "403e7b219581b6d4f83d061fc11059df6994451508069cb12a22a0bd891f1ae3"
+  },
+  {
+    "path": "src/features.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "22d7de40a5d0900476037c62f512260d9c1204131325d86f3e9ef62f57009bde"
+  },
+  {
+    "path": "src/feature_comparison.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "c48359514e6b0f88f2b2c6fbb2c503eb73d34be6f44ad7c92c13e8e11e613b74"
+  },
+  {
+    "path": "src/feature_runtime.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "a06ccaa3e2eb6c4bc968f4b0110e9d93d8b74454dded5f12404eb76e80089d51"
+  },
+  {
+    "path": "src/generate_sample_data.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "e617923991c9c5e44c1ab6c0bfd028ff5fae660fd8b91c576f53ddb2a163f875"
+  },
+  {
+    "path": "src/historical_trace.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "e030964a36975117e5cc6652b22297308a092777ac948d33c4a527d229bc8822"
+  },
+  {
+    "path": "src/kaggle_baseline.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "cc1a37371be61b1f0e1695df886a4dffa7dbb9ad2efd867725c26a0aa4f4b3d8"
+  },
+  {
+    "path": "src/model.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "a11c7beed62ab964a7c955ad427de73c4c901e58b81f58b4949bff1acb0067f0"
+  },
+  {
+    "path": "src/notebook_state.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "db4cbf8b8a36ec5f582a7752d0e25555285a3f66d34c366617c180e969854caf"
+  },
+  {
+    "path": "src/paired_baseline.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": true,
+    "sha256": "3672bef767a0f6135769e6688387eda4ab473acf5e5eecc80bc19e7d70a75717"
+  },
+  {
+    "path": "src/prepare_lcc_fasd.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "5fdbc23193d0b74f0e8eb51cb6465222ed0bc8503834b9f2e7c530b33c827096"
+  },
+  {
+    "path": "src/retake_policy.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "b1b63998238a7e19420cda06c620b24001884773f55015d2eea243754559a83e"
+  },
+  {
+    "path": "src/retake_quality.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "d6f3110ddcbdb8ea86a2352206052fcb6f7f8ff8480b2a420f3684622ddc724f"
+  },
+  {
+    "path": "src/retake_runtime.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "acd464dc2bd7e7922358ff1170f3498970b0dbed9754a83d9efa9f9eef5176f9"
+  },
+  {
+    "path": "src/scaling_protocol.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "7db371edce398c3f02a99016593bdd4ed6ae560be87220b02bce2676ac4aa589"
+  },
+  {
+    "path": "src/scaling_runtime.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "a9a83c8054c1dce23ef7d9d312666576d68704ffea425d305d3f343637246ace"
+  },
+  {
+    "path": "src/training_runtime.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "91945a381efb80624f7aa05cc28a2427ad7df6f6034a91c1041e572b55d737bb"
+  },
+  {
+    "path": "src/webcam_demo.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "55cfc42e29a2beca0fb5bf81fa23df3247f1b8cdad6c59541bb1de2727151ef7"
+  },
+  {
+    "path": "src/__init__.py",
+    "relationship": "Shared baseline dependency; text identical to existing repository",
+    "publication_privacy_adjustment": false,
+    "sha256": "e7558192595dcaf20a73092215d3572a3810578caccf76621a2ad7f88491b588"
+  },
+  {
+    "path": "tests/test_cnn_comparison.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "7ca79bb07bed257f3c7be0efa298f12c02fc2f2394067de1a3f792c84143c1f7"
+  },
+  {
+    "path": "tests/test_data_scaling.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": true,
+    "sha256": "6ffcfcea254f9d2ef39d5b68513de0a60223d976212f4024c87c5d1aa76e5ee2"
+  },
+  {
+    "path": "tests/test_feature_comparison.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "9aee48bc8e74e3dd5617b3d05b1cbdfe243834744700c10d4dd0c9c2a33d2490"
+  },
+  {
+    "path": "tests/test_historical_trace.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": true,
+    "sha256": "b592fedccb714eac5e6c61c393ac8ae041f860e7e1d263a5975109f57a14bcdd"
+  },
+  {
+    "path": "tests/test_kaggle_baseline.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "98d4f2983a5fb61d49f632afc5d4cfdc6039ce4d41276eb3f226e034ea3d81b6"
+  },
+  {
+    "path": "tests/test_paired_baseline.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": true,
+    "sha256": "60e56240b96f70fb7113b22b3c3b32e4661f496e15ab5158f7beb3c81a4d8654"
+  },
+  {
+    "path": "tests/test_retake_optimization.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": true,
+    "sha256": "897c404f754a14aa10988d9695c372d52527f3be52ce2e383fd7ce524166aee6"
+  },
+  {
+    "path": "tests/test_training_runtime.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "ea5ea231b1cd69924dff4091eca6f5495ca59f2cf37e6d443014b87f78594f8c"
+  },
+  {
+    "path": "tools/build_cnn_comparison_notebook.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "edc7821dcb9678791fde6e65e6a35af0151c49378225c7a67cd11d1ea68950d3"
+  },
+  {
+    "path": "tools/build_data_scaling_notebook.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "fe33326dee59c0568f6ad56bdf92890e1d12f5d3f1482e11469ec68c4f4d33a3"
+  },
+  {
+    "path": "tools/build_feature_comparison_notebook.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "f812dbff8d43cd21a27a3c2544ffb91dca668cef3464214f7171c53ed4208eb6"
+  },
+  {
+    "path": "tools/build_kaggle_notebook.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": true,
+    "sha256": "de1cb1124b11c4dbbe91adc0f9c3acb1bdd8339d37d6561b1a8332f358dff067"
+  },
+  {
+    "path": "tools/build_retake_optimization_notebook.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "0a3f5d4957c62d4702fb01e3952521c63e1986feb1d06f9d4f86519032eacedb"
+  },
+  {
+    "path": "tools/investigate_historical_sources.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "a09d26b86c90cdf69e1f534467a0f3c1536c002319297c875a959ff51203a843"
+  },
+  {
+    "path": "tools/validate_cnn_comparison.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "829342401cd03e334b80bf31e800e9c3c47c086a45c0591543df801ef6513900"
+  },
+  {
+    "path": "tools/validate_feature_comparison.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "cab689c8bde46aa10ae02335d8d1e5da153a34eaa5071b587ae7844df24db28b"
+  },
+  {
+    "path": "tools/validate_retake_optimization.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "99859b99ea89c03aa9be54f682b8c3a71bb0eb6244e1664532d926838b04c446"
+  },
+  {
+    "path": "tools/verify_saved_results.py",
+    "relationship": "New extension file",
+    "publication_privacy_adjustment": false,
+    "sha256": "62fdc836f7c1f345b38f8cf29ee7d11e6e69fce7d2bbb1815d5665984fabf88e"
+  }
+]

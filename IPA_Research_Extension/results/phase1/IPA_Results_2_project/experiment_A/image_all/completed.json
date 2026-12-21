@@ -1,0 +1,20 @@
+{
+  "artifacts": {
+    "calibration.json": "bdc4cb94a3f28ca6a363b44924f5ae2c0fa3cf0786a4b42493f7159a12321dd1",
+    "comparison_plot.png": "3000b720bc7cb518ab90242761b009e8550cf6063eaf4f4754a19d212927987c",
+    "configuration.json": "84fec137ea16bea20877af7daa6fd33b2481e0d0ee830739f8d9257418d41a70",
+    "confusion_matrices.csv": "c8af33d91e3ba6c40f18fadd6bd6c033665076b1b25859c53afa24dfc55f658d",
+    "confusion_matrices_plot.png": "1d02c75b80fd9a17315ead2ef2d965cea458f8849eeb10961400bd91a2e98b7b",
+    "historical_comparison.csv": "23a34fce4843b94d3db36de5b551bcc5092bcd3df2fa4906047a6b02914cb67f",
+    "inner_cv_not_used.json": "ab6d782996925c71753ec2a719a5f3a879e65b7aacb33a7838f7a603302a817d",
+    "metrics_detailed.csv": "9f0ca788b86dbaa0c007464bab23a80041926d320256cbae30689dad18dd20e6",
+    "metrics_summary.csv": "fc9ba05ec5b85c713d60a8d813e18c2033e49688aa79432d3ee03dc2274bdbf3",
+    "replay_svm.joblib": "af91b8bd5cbf0eb6f217bde61995db347d18fef8622eba88d4772cbd55dd41bc",
+    "resources.json": "f053de5fd81112167198cd5879c674ed16ce49fe470c728a795ec1e9cefd7ae8",
+    "trial_decisions.csv": "6bfc834b9817026f4a1add2dde8f696fccd3f05943c6099961cfe3ca8c5a4b6b",
+    "worker.log": "272d5b36c80a2dcac54e2f06ab7633b505b6fc6c3932ccfe080331869abadf32"
+  },
+  "configuration": "image_all",
+  "context_key": "6d7e7fee23c9b5415608e6ac8a64d65034aeddbdf30172e4a66dacb18aab7b32",
+  "experiment": "A"
+}
