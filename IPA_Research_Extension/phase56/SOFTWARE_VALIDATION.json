@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "tests_run": 103,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 334.424,
+  "preserved_preexisting_files": 130,
+  "changed_preexisting_files": [],
+  "real_dataset_training_local": false,
+  "phase56_torch_required": false,
+  "validation_scope": "Full regression suite: synthetic image fixtures, metadata and tiny CPU classifier/CNN fits for unchanged earlier-phase regression tests only; no real data fitting",
+  "checks": [
+    "All six quality definitions, exact original brightness/Laplacian parity",
+    "Exact Phase 2/3 training initial-image stream and Color LBP feature parity",
+    "Verified feature seeding, unique-image cache reuse and corruption rejection",
+    "Nested component-only OOF fitting/C selection and completed-fold recovery",
+    "Training-only normalization, predefined 165-candidate search and 18 frozen policies",
+    "Policy freeze exists before first development capture/score pass",
+    "R0/R1 semantics, exact original R2 predictions/flags, R5 verification/fallback/manual review",
+    "At most two captures; inconclusive full-cohort and conditional denominators",
+    "Latency path accounting charges initial confidence and second-image verification",
+    "Paired component uncertainty and non-dominated point calculations",
+    "Verified historical Color LBP reuse and changed-artifact fallback",
+    "End-to-end interrupted policy recovery without classifier/OOF refits; completed run skips audits",
+    "ZIP checksum integrity and raw-image/feature-array exclusion",
+    "Self-contained CPU notebook execution while Torch imports are blocked",
+    "All 130 pre-existing files byte-identical"
+  ],
+  "limitations": [
+    "No real-data policy results or measured Kaggle runtime locally",
+    "Supplied F1/D1 rates unverified locally: compatible saved result export unavailable",
+    "Reported policy latency is a measured-component path estimate plus cached dispatch, not fresh end-to-end timing",
+    "Shared-process high-water RAM cannot be attributed independently to each policy",
+    "Development retake budgets/security improvements are not guaranteed",
+    "Kaggle 10-40 minute cold / 1-5 minute useful-cache estimates are unmeasured"
+  ],
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "phase56_workflow_uses_cnn": false,
+  "existing_research_cnn_artifacts_modified": false
+}

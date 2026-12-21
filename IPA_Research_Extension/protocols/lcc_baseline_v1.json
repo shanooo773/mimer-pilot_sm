@@ -1,0 +1,31 @@
+{
+  "approved_archive_sha256": "59e8c312a088ae9c69e14a171ef094c86fc475540ad27b78a3b2d7e9b8d2d6c4",
+  "holdout_keys_sha256": "b5468971a486af42d30bea6db26d284955c7d6779d0c31c0165816e066f8197e",
+  "note": "Approved frozen metadata only. Evaluation excluded. No increased source utilization. Actual dataset usage permission still required.",
+  "paired_counts": {
+    "A": {
+      "holdout": 873,
+      "training": 1182
+    },
+    "B": {
+      "holdout": 855,
+      "training": 1200
+    }
+  },
+  "pool_inventory_fingerprint": "d8e6a39f4bdbc9d9eb7d5c5834c245930dde1f90b2c5b77cb43b2a9d4a38e58a",
+  "schema_version": 1,
+  "seed": 42,
+  "selected_sources": 1370,
+  "selection_sha256": "9fa80ad820e2d802e5a0e869224bb1b2aca771cfe6d75234b075e17a16ff1b2b",
+  "source_counts": {
+    "A": {
+      "holdout": 582,
+      "training": 788
+    },
+    "B": {
+      "holdout": 570,
+      "training": 800
+    }
+  },
+  "trials_per_condition": 3
+}

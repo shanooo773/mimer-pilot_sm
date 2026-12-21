@@ -1,0 +1,2930 @@
+[
+  {
+    "path": ".gitignore",
+    "origin": "Publication documentation/verification",
+    "bytes": 306,
+    "sha256": "0c4492a8233d1215a0fc6a87e6ac3e73cba65bc0b60e8af8253f6baf62b11254"
+  },
+  {
+    "path": "documentation/ARCHIVE_INVENTORY.json",
+    "origin": "publication review",
+    "bytes": 1782,
+    "sha256": "2735aab2e00a55120ed3a6ae144287526c946f2a62f85f85dbfd58172f205795"
+  },
+  {
+    "path": "documentation/ARTIFACT_REVIEW.md",
+    "origin": "Publication documentation/verification",
+    "bytes": 3634,
+    "sha256": "b719b66599a652cff8abf40983d700c0460012a9e95e0767f3c538b190ed89dc"
+  },
+  {
+    "path": "documentation/CODE_PROVENANCE.json",
+    "origin": "Publication documentation/verification",
+    "bytes": 9547,
+    "sha256": "6e7c236bed121f8263b2e3b30cefe31fa7973356559ea45afda5d82fe591757e"
+  },
+  {
+    "path": "documentation/EXCLUDED_ARCHIVE_MEMBERS.json",
+    "origin": "publication review",
+    "bytes": 152175,
+    "sha256": "fa7893104d177a14976589b21da1ef76a967b280dbba9bf734a9bc75288faa2b"
+  },
+  {
+    "path": "documentation/methodology/CNN_COMPARISON_README.md",
+    "origin": "CNN_COMPARISON_README.md",
+    "bytes": 14177,
+    "sha256": "a3284b16e8189b52a2eb0782abfae8f1f5482b2583f3e5e9ee347e7eb6fcf6c2"
+  },
+  {
+    "path": "documentation/methodology/DATA_SCALING_README.md",
+    "origin": "DATA_SCALING_README.md",
+    "bytes": 10985,
+    "sha256": "6237c8e9052fa214b872bcce2bdd9d01906456b2029ec80e30adef84a74f8fff"
+  },
+  {
+    "path": "documentation/methodology/FEATURE_COMPARISON_README.md",
+    "origin": "FEATURE_COMPARISON_README.md",
+    "bytes": 11214,
+    "sha256": "abdbd4d274a9dde64b8fb129f06a75a93d1086d5f4565d9791e7f0e81cea7744"
+  },
+  {
+    "path": "documentation/methodology/KAGGLE_BASELINE_README.md",
+    "origin": "KAGGLE_BASELINE_README.md",
+    "bytes": 15472,
+    "sha256": "adab5052909e0663e9e6717866927589b461fd4ca5702540771608bb269ded79"
+  },
+  {
+    "path": "documentation/methodology/RETAKE_OPTIMIZATION_README.md",
+    "origin": "RETAKE_OPTIMIZATION_README.md",
+    "bytes": 15085,
+    "sha256": "c0fc69d52f93d6b513fcbbb46aec744f3c5dfef30924899cfa5ed16d8275e7f0"
+  },
+  {
+    "path": "documentation/NOTEBOOK_PRIVATE_REQUIREMENTS.json",
+    "origin": "publication review",
+    "bytes": 3389,
+    "sha256": "89eeb23ab43110657910561b58afdd5e32fb2f5b13e58c370a9a09b5b6d27277"
+  },
+  {
+    "path": "documentation/PUBLICATION_VALIDATION.json",
+    "origin": "Publication documentation/verification",
+    "bytes": 891,
+    "sha256": "cc4ef569277d84708e4245619624bdc6b0552295845154d15f02ca7f719f0b7a"
+  },
+  {
+    "path": "documentation/REPRODUCING.md",
+    "origin": "Publication documentation/verification",
+    "bytes": 4117,
+    "sha256": "9c51af99de70027fec505aacee759a7f21326fd4582e52b828bf5b96d484779e"
+  },
+  {
+    "path": "documentation/RESULTS_VERIFICATION.json",
+    "origin": "Publication documentation/verification",
+    "bytes": 11826,
+    "sha256": "bf7265c0382714dc5c6fc28f84f49bb53a12ba934f270b86cba4aa00f14b4eec"
+  },
+  {
+    "path": "documentation/validation/KAGGLE_TRAINING_VALIDATION.json",
+    "origin": "KAGGLE_TRAINING_VALIDATION.json",
+    "bytes": 5744,
+    "sha256": "f6a889987ba3dfc0b00250e71c945c0d5402f266c90c50686bb9308600ab2312"
+  },
+  {
+    "path": "main.py",
+    "origin": "main.py",
+    "bytes": 7434,
+    "sha256": "b4d3c0a42f7fbe77ce18a273d7d9df0403e9d9f2d703f04e74599b65a505dd73"
+  },
+  {
+    "path": "notebooks/IPA_Kaggle_Baseline.ipynb",
+    "origin": "IPA_Kaggle_Baseline.ipynb (privacy-sanitized publication copy)",
+    "bytes": 203620,
+    "sha256": "785033780f009307fe29ce69dffb16f1c56f512f43254f7dd7c7c308d3333eec"
+  },
+  {
+    "path": "notebooks/IPA_Kaggle_CNN_Comparison.ipynb",
+    "origin": "IPA_Kaggle_CNN_Comparison.ipynb (privacy-sanitized publication copy)",
+    "bytes": 132639,
+    "sha256": "bf51c6ae3a8c08dc996701343dad86928a10d2a56f4616cd9af2fa8200256bd8"
+  },
+  {
+    "path": "notebooks/IPA_Kaggle_Data_Scaling.ipynb",
+    "origin": "IPA_Kaggle_Data_Scaling.ipynb (privacy-sanitized publication copy)",
+    "bytes": 229981,
+    "sha256": "cf7fa45a588eebe7b3f228d6c3945dee073e3702b750dbdda52d013a936539ef"
+  },
+  {
+    "path": "notebooks/IPA_Kaggle_Feature_Comparison.ipynb",
+    "origin": "IPA_Kaggle_Feature_Comparison.ipynb (privacy-sanitized publication copy)",
+    "bytes": 107117,
+    "sha256": "4e3f45bf908dd0987ecd1ac785c1d8568cc317b9fa45a3fd4a8fad01d360f249"
+  },
+  {
+    "path": "notebooks/IPA_Kaggle_Retake_Optimization.ipynb",
+    "origin": "IPA_Kaggle_Retake_Optimization.ipynb (privacy-sanitized publication copy)",
+    "bytes": 154519,
+    "sha256": "6f15a2f2fb3535cc3c9ed7af35b8a7885724c23660529528c2da02e03bade736"
+  },
+  {
+    "path": "phase2/manifests/scaling_source_counts.csv",
+    "origin": "phase2\\manifests\\scaling_source_counts.csv",
+    "bytes": 293,
+    "sha256": "7ad935817df368a1e074e31d780971dc310eb3a2a238e39928f3cb583b5dc933"
+  },
+  {
+    "path": "phase2/SOFTWARE_VALIDATION.json",
+    "origin": "phase2\\SOFTWARE_VALIDATION.json",
+    "bytes": 3858,
+    "sha256": "2c2879a2f5549e0c77a0c7481bc8ba71122f8653fb79841271d0f7a0902d5440"
+  },
+  {
+    "path": "phase3/FEATURE_CONFIGURATIONS.json",
+    "origin": "phase3\\FEATURE_CONFIGURATIONS.json",
+    "bytes": 923,
+    "sha256": "baa30fef102f427da5e299519cdc085a574dc997daa87069cbf47cbf4e5451a3"
+  },
+  {
+    "path": "phase3/REFERENCE_VERIFICATION.json",
+    "origin": "phase3\\REFERENCE_VERIFICATION.json",
+    "bytes": 1466,
+    "sha256": "ac6bd05b04a58e8293a2a4782df2ade745a7be1b4b46ad8e68ec271670082df0"
+  },
+  {
+    "path": "phase3/SOFTWARE_VALIDATION.json",
+    "origin": "phase3\\SOFTWARE_VALIDATION.json",
+    "bytes": 1730,
+    "sha256": "7d2475048a6aa1304dc8bffe11daf2060dc0ca842d3550ce3f84b04ba3508678"
+  },
+  {
+    "path": "phase4/CNN_ARCHITECTURE.json",
+    "origin": "phase4\\CNN_ARCHITECTURE.json",
+    "bytes": 11329,
+    "sha256": "894fc343b2e131d4bda016b30bb406ec66269f601368e02806247ef0ccac71d8"
+  },
+  {
+    "path": "phase4/REFERENCE_VERIFICATION.json",
+    "origin": "phase4\\REFERENCE_VERIFICATION.json",
+    "bytes": 566,
+    "sha256": "70eab958d17cb9567ed6614c97f5cf227ad417f328e7375858f2c06835af114e"
+  },
+  {
+    "path": "phase4/SOFTWARE_VALIDATION.json",
+    "origin": "phase4\\SOFTWARE_VALIDATION.json",
+    "bytes": 1926,
+    "sha256": "8b06194a527f36cca8b7dc95ba742ea0a7ff50b4862dc02327d6ffdb840b6b38"
+  },
+  {
+    "path": "phase4/TRAINING_CONFIGURATION.json",
+    "origin": "phase4\\TRAINING_CONFIGURATION.json",
+    "bytes": 543,
+    "sha256": "9fa014cb5d36cffbf7787d52706c382db5f4399e8e9ea6aced26b976ad3a4f7a"
+  },
+  {
+    "path": "phase56/PREDEFINED_SEARCH.json",
+    "origin": "phase56\\PREDEFINED_SEARCH.json",
+    "bytes": 583,
+    "sha256": "c6157f57be3c33c9a22b40e18ba661d5b3d499adc2169c7d277697795410d487"
+  },
+  {
+    "path": "phase56/QUALITY_FEATURE_SPECIFICATIONS.json",
+    "origin": "phase56\\QUALITY_FEATURE_SPECIFICATIONS.json",
+    "bytes": 804,
+    "sha256": "bf7542bdecb778405d1078b015edc75a655cbbfae5f527d358a55951a2f15f8a"
+  },
+  {
+    "path": "phase56/REFERENCE_VERIFICATION.json",
+    "origin": "phase56\\REFERENCE_VERIFICATION.json",
+    "bytes": 578,
+    "sha256": "606df6967434295b5c2205f27aa681791d26df18417fad80d0b827559d071b6d"
+  },
+  {
+    "path": "phase56/SOFTWARE_VALIDATION.json",
+    "origin": "phase56\\SOFTWARE_VALIDATION.json",
+    "bytes": 2455,
+    "sha256": "8287015d6906ae5b92eedc3f23a73e58402a7b3bca65d05be4d1bbd459434e22"
+  },
+  {
+    "path": "protocols/lcc_baseline_v1.json",
+    "origin": "protocols\\lcc_baseline_v1.json",
+    "bytes": 954,
+    "sha256": "e520a8a32b712a5270f8d1b60e84190736a15f2f1e78ef76717f85fd0c51c3ba"
+  },
+  {
+    "path": "README.md",
+    "origin": "Publication documentation/verification",
+    "bytes": 8333,
+    "sha256": "9d81c8474588ce42f699f277cdec3893040e3e706d09007de7c285e007f36cfa"
+  },
+  {
+    "path": "requirements.txt",
+    "origin": "requirements.txt",
+    "bytes": 71,
+    "sha256": "a08bde86c2ca5619877d2a75c8d054f6c26d4ef784d26d5ad4506f8caf637e63"
+  },
+  {
+    "path": "results/phase1/AUDIT_AGGREGATE_SUMMARY.json",
+    "origin": "Publication documentation/verification",
+    "bytes": 2325,
+    "sha256": "3889866769d5d21501e47cae3182b17cd7296e123dfb6b704e29535adc686057"
+  },
+  {
+    "path": "results/phase1/IPA_Results_1_downloads/environment.json",
+    "origin": "IPA_Results (1).zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase1/IPA_Results_1_downloads/requirements-resolved.txt",
+    "origin": "IPA_Results (1).zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/block_all_experiment_comparison_plot.png",
+    "origin": "IPA_Results (2).zip:block_all_experiment_comparison_plot.png",
+    "bytes": 149536,
+    "sha256": "9aa058f5b0448c63b5bb92ca1d1a49891b1b9746c57999f746fcee1537159137"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/block_normal_experiment_comparison_plot.png",
+    "origin": "IPA_Results (2).zip:block_normal_experiment_comparison_plot.png",
+    "bytes": 129264,
+    "sha256": "2d13bd248669e253fd3256ed4c941002b9f5b43732f0f56e4dce0c94e5f80a33"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/COMPARISON_LIMITATION.txt",
+    "origin": "IPA_Results (2).zip:COMPARISON_LIMITATION.txt",
+    "bytes": 298,
+    "sha256": "636998d35290c2f509cad248021e4949ffa4481fa74b800e91705e3bf117d615"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/environment.json",
+    "origin": "IPA_Results (2).zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/comparison_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/comparison_plot.png",
+    "bytes": 156383,
+    "sha256": "0ece39f417965ddc3074f2ce933030be7bf9bb9724e4ca4db76bdb09c400ada5"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/completed.json",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/completed.json",
+    "bytes": 1398,
+    "sha256": "2d11e3cb9912a40970cdc0e1e215a6c7992a8b59aa8a0c36f39f906cd7c468a5"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/configuration.json",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/configuration.json",
+    "bytes": 482,
+    "sha256": "133d01cee43e109a3c13c0806bb2cdf63c61dfc8554e56320527d2afd3cc3941"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/confusion_matrices.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "94805326ea7faad328fdf18ea93cfad20b99eb43b5caec403dc647736875d086"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/confusion_matrices_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/confusion_matrices_plot.png",
+    "bytes": 92213,
+    "sha256": "014be4f549c974d095ae4cb735012eba98fcead660d456d24e5244ef4fa3bdb5"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/historical_comparison.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/historical_comparison.csv",
+    "bytes": 1716,
+    "sha256": "7d85374a4853afa5653a7fbdb6d0e110ed5655d34deb38bc805394f1ee710806"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/metrics_detailed.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/metrics_detailed.csv",
+    "bytes": 1966,
+    "sha256": "1e3406ff59cafdf12dbe4203c5b9e32c0a3e0a20d7ff80f326868595d893219b"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/metrics_summary.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/metrics_summary.csv",
+    "bytes": 593,
+    "sha256": "bca48037e6411f34dcd0f68787778ae35b07301a7a2df49c72c553204422ba1b"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_all/resources.json",
+    "origin": "IPA_Results (2).zip:experiment_A/block_all/resources.json",
+    "bytes": 1755,
+    "sha256": "b1fe7a6a45f829e5e07ad94ee659d89429e016dc4d22e33b22f6c145b9da4d8d"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/comparison_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/comparison_plot.png",
+    "bytes": 151907,
+    "sha256": "cf70217dab6e97611feb48721a52b6b55f4c850f9c91b7b6bd327eda38aa3e8f"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/completed.json",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/completed.json",
+    "bytes": 1401,
+    "sha256": "18f3f4b6ac2afe806ff7a6bb719983a02ef128590e4054a54e04d392cc3b9040"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/configuration.json",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/configuration.json",
+    "bytes": 500,
+    "sha256": "c8db8776991170b28b3a170378e48d648876bebdaafbed3b52c8143b160923ec"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/confusion_matrices.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/confusion_matrices.csv",
+    "bytes": 443,
+    "sha256": "7a53cf87ab6273269d5897c9ea25397c27fade5c966f31cc2e903819b5d5f014"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/confusion_matrices_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/confusion_matrices_plot.png",
+    "bytes": 92914,
+    "sha256": "4316287d08d98105cfd10a6cc963060d3d4264a65bb97ea64adb3e5314716dec"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/historical_comparison.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/historical_comparison.csv",
+    "bytes": 1433,
+    "sha256": "d36d0db0144908bb3ddce19116dadaaaa04d56bf18dee6b960593bca488e92d5"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/metrics_detailed.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/metrics_detailed.csv",
+    "bytes": 1973,
+    "sha256": "01d99f8435750cc4eced15bd8024742f2467573e575d6592d994d94776889b69"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/metrics_summary.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/metrics_summary.csv",
+    "bytes": 596,
+    "sha256": "2216449686d53d331157cd8d92579857b6889edca18b0fa7e1925d678956880b"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/block_normal/resources.json",
+    "origin": "IPA_Results (2).zip:experiment_A/block_normal/resources.json",
+    "bytes": 1756,
+    "sha256": "ea4f794cc666d6e5088d998742c63c01bc705011e8d2a5ea81ff3a1f434565f5"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/comparison_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/comparison_plot.png",
+    "bytes": 150659,
+    "sha256": "3000b720bc7cb518ab90242761b009e8550cf6063eaf4f4754a19d212927987c"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/completed.json",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/completed.json",
+    "bytes": 1397,
+    "sha256": "1b34136c052e9e72e75ba75299be33ad4ecda3778db5d340495f869a5a64d986"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/configuration.json",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/configuration.json",
+    "bytes": 488,
+    "sha256": "84fec137ea16bea20877af7daa6fd33b2481e0d0ee830739f8d9257418d41a70"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/confusion_matrices.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "c8af33d91e3ba6c40f18fadd6bd6c033665076b1b25859c53afa24dfc55f658d"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/confusion_matrices_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/confusion_matrices_plot.png",
+    "bytes": 93175,
+    "sha256": "1d02c75b80fd9a17315ead2ef2d965cea458f8849eeb10961400bd91a2e98b7b"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/historical_comparison.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/historical_comparison.csv",
+    "bytes": 1403,
+    "sha256": "23a34fce4843b94d3db36de5b551bcc5092bcd3df2fa4906047a6b02914cb67f"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/metrics_detailed.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/metrics_detailed.csv",
+    "bytes": 1958,
+    "sha256": "9f0ca788b86dbaa0c007464bab23a80041926d320256cbae30689dad18dd20e6"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/metrics_summary.csv",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/metrics_summary.csv",
+    "bytes": 591,
+    "sha256": "fc9ba05ec5b85c713d60a8d813e18c2033e49688aa79432d3ee03dc2274bdbf3"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_A/image_all/resources.json",
+    "origin": "IPA_Results (2).zip:experiment_A/image_all/resources.json",
+    "bytes": 1753,
+    "sha256": "f053de5fd81112167198cd5879c674ed16ce49fe470c728a795ec1e9cefd7ae8"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/comparison_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/comparison_plot.png",
+    "bytes": 158232,
+    "sha256": "9f052f9f6a254097ae42772f2ad1cf801ed9037e8a987c4c122872133e98bcc0"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/completed.json",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/completed.json",
+    "bytes": 1297,
+    "sha256": "8b74ca3f7ed32854857f7f8e838a5526cd7a6611eacec6fdc62817a5b35bfab9"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/configuration.json",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/configuration.json",
+    "bytes": 482,
+    "sha256": "b72dda4eb8533432015be394443a7acc827e84e06cab841673024229e9127ed6"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/confusion_matrices.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "1c3e99322d9cbd7a52a2d7aa122986b52cbd13b013abfc21992fe1bc3c9287d8"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/confusion_matrices_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/confusion_matrices_plot.png",
+    "bytes": 91728,
+    "sha256": "959c434d578d02229fdeb29444903038051d15d90d198b3dd4416458338f4a83"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/metrics_detailed.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/metrics_detailed.csv",
+    "bytes": 1993,
+    "sha256": "1dce92004a493405fb4316ec7544c12cfd8384a2c8866f34b8273141280944ed"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/metrics_summary.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/metrics_summary.csv",
+    "bytes": 594,
+    "sha256": "ad25a0b99cfdf0861ed5da931b5c7cfe55fba335f7b1f70ea13908448863edc4"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_all/resources.json",
+    "origin": "IPA_Results (2).zip:experiment_B/block_all/resources.json",
+    "bytes": 1752,
+    "sha256": "fddfcfc33a7ef60dbc5a98186b7552c520fda03003011c58d57e74bf87ecf91c"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/comparison_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/comparison_plot.png",
+    "bytes": 154654,
+    "sha256": "66b9920967ee546505dfba3f04554b6f9b82eb904bffba58688ab7acee980a8e"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/completed.json",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/completed.json",
+    "bytes": 1300,
+    "sha256": "15b43c89d3d0017b4ad63abfa0da0328f4349d0fea0a8a74b32e44a6a2e0738c"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/configuration.json",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/configuration.json",
+    "bytes": 500,
+    "sha256": "0e41cf0083e994f9397a11f29b58a5f2b9a88993c2ec90e097905c2575347597"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/confusion_matrices.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/confusion_matrices.csv",
+    "bytes": 442,
+    "sha256": "cca0398fd890ede496c9d84cd51de24d009968fc55fee4320952fe34e4cc3134"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/confusion_matrices_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/confusion_matrices_plot.png",
+    "bytes": 91526,
+    "sha256": "ba14b9528b98e5303d8e7369db497a55400b0f55e8b95d9ee0476bda0ec24e69"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/metrics_detailed.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/metrics_detailed.csv",
+    "bytes": 1959,
+    "sha256": "8eb03e03828143c029a84be83baa66640206d77aa3b1c685eb4c2c69779f1dd0"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/metrics_summary.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/metrics_summary.csv",
+    "bytes": 592,
+    "sha256": "1a3fe947ef29594fd7e609ca0e1fdb5ee0df2379fe40b3cc76221d1443b7d310"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/block_normal/resources.json",
+    "origin": "IPA_Results (2).zip:experiment_B/block_normal/resources.json",
+    "bytes": 1754,
+    "sha256": "f501b8e15bac0e2f3a188791d60c099ebee6c4d95dcc7b8d44351841ecb8c4ae"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/comparison_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/comparison_plot.png",
+    "bytes": 154155,
+    "sha256": "ba6762fd312f6eeb4dae8f03968510b3de57052e95db57cade3259fa1f378d8d"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/completed.json",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/completed.json",
+    "bytes": 1296,
+    "sha256": "898e7078d6578b2f90692f97322b8052ecedb2116f9aea13c57152fc74ea0f34"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/configuration.json",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/configuration.json",
+    "bytes": 488,
+    "sha256": "18f4dcaf52b01c172ab9d75ee6f22e4ab4b4b4ccdad431f928795b18bf2d3e76"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/confusion_matrices.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "912f044f5774bfcde8aee4e83947e1c504ad601d985069daeff2132723a7dc0c"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/confusion_matrices_plot.png",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/confusion_matrices_plot.png",
+    "bytes": 92588,
+    "sha256": "5d13dfa43a6ca265a5aaf3e0239984654d8db5d82d09688cbfc76d55b1b151fb"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/metrics_detailed.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/metrics_detailed.csv",
+    "bytes": 1982,
+    "sha256": "c35ca075a16c1c3e143112d1a9d8ba4ca675e95e05322c41836d286b216dd5f2"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/metrics_summary.csv",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/metrics_summary.csv",
+    "bytes": 593,
+    "sha256": "4280324dd4f694270e8e8df0500ef6befe44bc52246d4eafdd4b7bec55d8ea75"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiment_B/image_all/resources.json",
+    "origin": "IPA_Results (2).zip:experiment_B/image_all/resources.json",
+    "bytes": 1752,
+    "sha256": "b092101010d015bce64b5a214ae37ce6c316c24d53f6eb9de7d66ca40ef5bd74"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/EXPERIMENT_REPORT.md",
+    "origin": "IPA_Results (2).zip:EXPERIMENT_REPORT.md",
+    "bytes": 1739,
+    "sha256": "ee266ec648c6c32c64e98e81d6d53ffa38af51808aa8ede8b1ecc958aa5bf0b5"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/experiments_comparison.csv",
+    "origin": "IPA_Results (2).zip:experiments_comparison.csv",
+    "bytes": 10959,
+    "sha256": "555339a4108cc6afc4b6b65ca19d053063c97cf529c909d27c55159342b811dc"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/image_all_experiment_comparison_plot.png",
+    "origin": "IPA_Results (2).zip:image_all_experiment_comparison_plot.png",
+    "bytes": 133778,
+    "sha256": "38babbf2372fc4b1dbc5cb7a703fa5bdcc732d7b18a04e03a0304a8feb891190"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/licensing_limitation.json",
+    "origin": "IPA_Results (2).zip:licensing_limitation.json",
+    "bytes": 250,
+    "sha256": "165583c8324ae49aba54bebf7d5ec5cc0c6e4d633456235ce7a71618c375da0e"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/requirements-resolved.txt",
+    "origin": "IPA_Results (2).zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/resource_comparison_plot.png",
+    "origin": "IPA_Results (2).zip:resource_comparison_plot.png",
+    "bytes": 45745,
+    "sha256": "96684f55eb767a9049ccaec4742db398062bc3a35115a16b46df0c4be475644e"
+  },
+  {
+    "path": "results/phase1/IPA_Results_2_project/resources_comparison.csv",
+    "origin": "IPA_Results (2).zip:resources_comparison.csv",
+    "bytes": 371,
+    "sha256": "efa09b3344fb3ca04f6146c788a12988c80919e7a790d0854021aaf7fddd68ec"
+  },
+  {
+    "path": "results/phase1/IPA_Results_downloads/environment.json",
+    "origin": "IPA_Results.zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase1/IPA_Results_downloads/requirements-resolved.txt",
+    "origin": "IPA_Results.zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/comparison_plot.png",
+    "bytes": 154654,
+    "sha256": "66b9920967ee546505dfba3f04554b6f9b82eb904bffba58688ab7acee980a8e"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/completed.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/completed.json",
+    "bytes": 1495,
+    "sha256": "4175508908ef44124d10688beb4524e13005dd0e1580735e7b8ed7d4453903be"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/configuration.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/configuration.json",
+    "bytes": 519,
+    "sha256": "940a42b2ccb09e2d37c4eb58d02375295ce6b8b3bc4d1a99234ce5eb9553bc2a"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/confusion_matrices.csv",
+    "bytes": 442,
+    "sha256": "cca0398fd890ede496c9d84cd51de24d009968fc55fee4320952fe34e4cc3134"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/confusion_matrices_plot.png",
+    "bytes": 91526,
+    "sha256": "ba14b9528b98e5303d8e7369db497a55400b0f55e8b95d9ee0476bda0ec24e69"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/metrics_detailed.csv",
+    "bytes": 1993,
+    "sha256": "a7e4e0aab3951f765f581a52f89445afc347148d0035acf8585240dfef888c17"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/metrics_summary.csv",
+    "bytes": 591,
+    "sha256": "472917375555c93b1bb33314a1d07fa94cecbc06b33d02875595bfafa3e01d79"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B0/resources.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B0/resources.json",
+    "bytes": 1068,
+    "sha256": "e7ad15382ab463c1040d529f1f66ff304ad278f6c3a2662133e0fedaff102cb2"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/comparison_plot.png",
+    "bytes": 152946,
+    "sha256": "e767e6670e2b2d47d7d2a3ca05776ab34649dd545dc43d1e50d614335aefee6c"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/completed.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/completed.json",
+    "bytes": 1495,
+    "sha256": "fde51542f67007512bd3e24a24c452443e627815764df14eff7f5c720d086ee4"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/configuration.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/configuration.json",
+    "bytes": 519,
+    "sha256": "08832794e939fdd73e810c95abfb6601b3ec5b2019207a20c47854dd46637755"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "21b78b62341ce1f6e6a94b3dc26a801f83674efe665979635cc1462eb716ce7c"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/confusion_matrices_plot.png",
+    "bytes": 91567,
+    "sha256": "c6716ff6392fdfbfd253c83a71605c5426abe9fce6f912d69bb2974bf928ba26"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/metrics_detailed.csv",
+    "bytes": 1986,
+    "sha256": "ffaa8105af85ce56f479a7ee5a6071c2f08d6a1b05a98be562cf80c4b6ac09db"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/metrics_summary.csv",
+    "bytes": 592,
+    "sha256": "f20f75ccdf2d45b0b24cc102493deebdffd6dc053c10ea7d69ea369eb2bf6cbb"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B1/resources.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B1/resources.json",
+    "bytes": 1069,
+    "sha256": "6423bdf37dcdc7ff6be3f12fb58febabb21d7ae6be39861a7b78958e5c2e7ebe"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/comparison_plot.png",
+    "bytes": 153630,
+    "sha256": "5879949b5701cc5e05e16d97068f8ea35715c4ff576a4ca84b8c7d318c0537ba"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/completed.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/completed.json",
+    "bytes": 1495,
+    "sha256": "e839e2617e3dc203e7ec990b64d967c3ccdad2909723d8dbc126367fad7a610a"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/configuration.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/configuration.json",
+    "bytes": 519,
+    "sha256": "9e129481c9e01ecaa2d6dae11409ef388d6638f90c08e3208e16a5aeed4579ea"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "f05fd374fce039afc4ebb620a44d84b0655d165f4fa8a4fe279023a2b59aac75"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/confusion_matrices_plot.png",
+    "bytes": 92160,
+    "sha256": "32abe5454dfc04967ea4181e2ae57601c7c0e49842400530798a72b48127a073"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/metrics_detailed.csv",
+    "bytes": 2003,
+    "sha256": "493e6c74bf30bcea1b561e2a6aa3201bbfdb47f33d5c1ff88eb2e5a962c0f396"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/metrics_summary.csv",
+    "bytes": 594,
+    "sha256": "0e4d30726dffb8460d1e3f016f9c470595035e8d51019e2f4fd49b01779c07bd"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B2/resources.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B2/resources.json",
+    "bytes": 1075,
+    "sha256": "72979ad42b2044cd4ea99123a2ab0ce728a44360ba780cccacefded532abae44"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/comparison_plot.png",
+    "bytes": 148202,
+    "sha256": "41900c62a367d9116fd50310edc3a33d852d79bf8a241df3c6c897bc411c65fc"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/completed.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/completed.json",
+    "bytes": 1495,
+    "sha256": "74b3f1c00619196f558506ba429f3e1e18b0efec0bcb641d63ca7ecbecfb71be"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/configuration.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/configuration.json",
+    "bytes": 519,
+    "sha256": "b49df4f92d983a9b6e6b72c1ab0fe1a5c714b083e621d586a18513591a9ad397"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "97c05b29b4f76526df8dd64dbcb7f65100bde5ad9b8dab5b90e0016e9b31fc87"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/confusion_matrices_plot.png",
+    "bytes": 90539,
+    "sha256": "88ca2771ec1c02b337c38a01127b3d21b318d40f700ce88e4ac7bf4f7238d759"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/metrics_detailed.csv",
+    "bytes": 1994,
+    "sha256": "e5a2fc597992694e11ed96baf594d79efde9ac539bbe3e05ca32df1d074a5087"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/metrics_summary.csv",
+    "bytes": 591,
+    "sha256": "16789e197a55841b66dac9a6fae22b61bd989209bd4708ad7ef4466c877c468d"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/B3/resources.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:B3/resources.json",
+    "bytes": 1075,
+    "sha256": "d0b15fc84208aae5d158ce8d27211ac19f37f3f4d9c4ec82b3ef797287ce4750"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/component_bootstrap.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:component_bootstrap.csv",
+    "bytes": 11713,
+    "sha256": "9390858e5c9226419f7944a9cbb792b23522cd6d0e68cfe735f137f1f911e7b0"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/data_scaling_comparison.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:data_scaling_comparison.csv",
+    "bytes": 9512,
+    "sha256": "2e0e494e2747b29fea36149be1f0dbd7534e858f8da4f111d8a2d311c049d531"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/environment.json",
+    "origin": "IPA_Data_Scaling_Results (1).zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/learning_classifier_training_samples_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:learning_classifier_training_samples_plot.png",
+    "bytes": 209017,
+    "sha256": "f4c2a02bf8a6dcfec4d546faa82b550671175205a6f124c97e488145a4055a5d"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/learning_unique_sources_used_plot.png",
+    "origin": "IPA_Data_Scaling_Results (1).zip:learning_unique_sources_used_plot.png",
+    "bytes": 206774,
+    "sha256": "1cffc0251c2708900f4c56219af8ce8d2dc3d8e742482a85cac446d183cb7bb2"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/paired_component_uncertainty_vs_B0.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:paired_component_uncertainty_vs_B0.csv",
+    "bytes": 8915,
+    "sha256": "8792d0de29050efa61c06a66f97e730dcc53bb5f44c3908ffc43f57fa0814a79"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/paired_point_differences_vs_B0.csv",
+    "origin": "IPA_Data_Scaling_Results (1).zip:paired_point_differences_vs_B0.csv",
+    "bytes": 20038,
+    "sha256": "251736115c381fa2ed5fe42aa97992338681f83bb4a95e8771daaaf0437eac1c"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_1_project/requirements-resolved.txt",
+    "origin": "IPA_Data_Scaling_Results (1).zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/comparison_plot.png",
+    "bytes": 154654,
+    "sha256": "66b9920967ee546505dfba3f04554b6f9b82eb904bffba58688ab7acee980a8e"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/completed.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/completed.json",
+    "bytes": 1495,
+    "sha256": "4175508908ef44124d10688beb4524e13005dd0e1580735e7b8ed7d4453903be"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/configuration.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/configuration.json",
+    "bytes": 519,
+    "sha256": "940a42b2ccb09e2d37c4eb58d02375295ce6b8b3bc4d1a99234ce5eb9553bc2a"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/confusion_matrices.csv",
+    "bytes": 442,
+    "sha256": "cca0398fd890ede496c9d84cd51de24d009968fc55fee4320952fe34e4cc3134"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/confusion_matrices_plot.png",
+    "bytes": 91526,
+    "sha256": "ba14b9528b98e5303d8e7369db497a55400b0f55e8b95d9ee0476bda0ec24e69"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/metrics_detailed.csv",
+    "bytes": 1993,
+    "sha256": "a7e4e0aab3951f765f581a52f89445afc347148d0035acf8585240dfef888c17"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/metrics_summary.csv",
+    "bytes": 591,
+    "sha256": "472917375555c93b1bb33314a1d07fa94cecbc06b33d02875595bfafa3e01d79"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B0/resources.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B0/resources.json",
+    "bytes": 1068,
+    "sha256": "e7ad15382ab463c1040d529f1f66ff304ad278f6c3a2662133e0fedaff102cb2"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/comparison_plot.png",
+    "bytes": 152946,
+    "sha256": "e767e6670e2b2d47d7d2a3ca05776ab34649dd545dc43d1e50d614335aefee6c"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/completed.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/completed.json",
+    "bytes": 1495,
+    "sha256": "fde51542f67007512bd3e24a24c452443e627815764df14eff7f5c720d086ee4"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/configuration.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/configuration.json",
+    "bytes": 519,
+    "sha256": "08832794e939fdd73e810c95abfb6601b3ec5b2019207a20c47854dd46637755"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "21b78b62341ce1f6e6a94b3dc26a801f83674efe665979635cc1462eb716ce7c"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/confusion_matrices_plot.png",
+    "bytes": 91567,
+    "sha256": "c6716ff6392fdfbfd253c83a71605c5426abe9fce6f912d69bb2974bf928ba26"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/metrics_detailed.csv",
+    "bytes": 1986,
+    "sha256": "ffaa8105af85ce56f479a7ee5a6071c2f08d6a1b05a98be562cf80c4b6ac09db"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/metrics_summary.csv",
+    "bytes": 592,
+    "sha256": "f20f75ccdf2d45b0b24cc102493deebdffd6dc053c10ea7d69ea369eb2bf6cbb"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B1/resources.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B1/resources.json",
+    "bytes": 1069,
+    "sha256": "6423bdf37dcdc7ff6be3f12fb58febabb21d7ae6be39861a7b78958e5c2e7ebe"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/comparison_plot.png",
+    "bytes": 153630,
+    "sha256": "5879949b5701cc5e05e16d97068f8ea35715c4ff576a4ca84b8c7d318c0537ba"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/completed.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/completed.json",
+    "bytes": 1495,
+    "sha256": "e839e2617e3dc203e7ec990b64d967c3ccdad2909723d8dbc126367fad7a610a"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/configuration.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/configuration.json",
+    "bytes": 519,
+    "sha256": "9e129481c9e01ecaa2d6dae11409ef388d6638f90c08e3208e16a5aeed4579ea"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "f05fd374fce039afc4ebb620a44d84b0655d165f4fa8a4fe279023a2b59aac75"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/confusion_matrices_plot.png",
+    "bytes": 92160,
+    "sha256": "32abe5454dfc04967ea4181e2ae57601c7c0e49842400530798a72b48127a073"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/metrics_detailed.csv",
+    "bytes": 2003,
+    "sha256": "493e6c74bf30bcea1b561e2a6aa3201bbfdb47f33d5c1ff88eb2e5a962c0f396"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/metrics_summary.csv",
+    "bytes": 594,
+    "sha256": "0e4d30726dffb8460d1e3f016f9c470595035e8d51019e2f4fd49b01779c07bd"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B2/resources.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B2/resources.json",
+    "bytes": 1075,
+    "sha256": "72979ad42b2044cd4ea99123a2ab0ce728a44360ba780cccacefded532abae44"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/comparison_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/comparison_plot.png",
+    "bytes": 148202,
+    "sha256": "41900c62a367d9116fd50310edc3a33d852d79bf8a241df3c6c897bc411c65fc"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/completed.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/completed.json",
+    "bytes": 1495,
+    "sha256": "74b3f1c00619196f558506ba429f3e1e18b0efec0bcb641d63ca7ecbecfb71be"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/configuration.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/configuration.json",
+    "bytes": 519,
+    "sha256": "b49df4f92d983a9b6e6b72c1ab0fe1a5c714b083e621d586a18513591a9ad397"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/confusion_matrices.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "97c05b29b4f76526df8dd64dbcb7f65100bde5ad9b8dab5b90e0016e9b31fc87"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/confusion_matrices_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/confusion_matrices_plot.png",
+    "bytes": 90539,
+    "sha256": "88ca2771ec1c02b337c38a01127b3d21b318d40f700ce88e4ac7bf4f7238d759"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/metrics_detailed.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/metrics_detailed.csv",
+    "bytes": 1994,
+    "sha256": "e5a2fc597992694e11ed96baf594d79efde9ac539bbe3e05ca32df1d074a5087"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/metrics_summary.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/metrics_summary.csv",
+    "bytes": 591,
+    "sha256": "16789e197a55841b66dac9a6fae22b61bd989209bd4708ad7ef4466c877c468d"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/B3/resources.json",
+    "origin": "IPA_Data_Scaling_Results.zip:B3/resources.json",
+    "bytes": 1075,
+    "sha256": "d0b15fc84208aae5d158ce8d27211ac19f37f3f4d9c4ec82b3ef797287ce4750"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/component_bootstrap.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:component_bootstrap.csv",
+    "bytes": 11713,
+    "sha256": "9390858e5c9226419f7944a9cbb792b23522cd6d0e68cfe735f137f1f911e7b0"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/data_scaling_comparison.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:data_scaling_comparison.csv",
+    "bytes": 9512,
+    "sha256": "2e0e494e2747b29fea36149be1f0dbd7534e858f8da4f111d8a2d311c049d531"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/environment.json",
+    "origin": "IPA_Data_Scaling_Results.zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/learning_classifier_training_samples_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:learning_classifier_training_samples_plot.png",
+    "bytes": 209017,
+    "sha256": "f4c2a02bf8a6dcfec4d546faa82b550671175205a6f124c97e488145a4055a5d"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/learning_unique_sources_used_plot.png",
+    "origin": "IPA_Data_Scaling_Results.zip:learning_unique_sources_used_plot.png",
+    "bytes": 206774,
+    "sha256": "1cffc0251c2708900f4c56219af8ce8d2dc3d8e742482a85cac446d183cb7bb2"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/paired_component_uncertainty_vs_B0.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:paired_component_uncertainty_vs_B0.csv",
+    "bytes": 8915,
+    "sha256": "8792d0de29050efa61c06a66f97e730dcc53bb5f44c3908ffc43f57fa0814a79"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/paired_point_differences_vs_B0.csv",
+    "origin": "IPA_Data_Scaling_Results.zip:paired_point_differences_vs_B0.csv",
+    "bytes": 20038,
+    "sha256": "251736115c381fa2ed5fe42aa97992338681f83bb4a95e8771daaaf0437eac1c"
+  },
+  {
+    "path": "results/phase2/IPA_Data_Scaling_Results_downloads/requirements-resolved.txt",
+    "origin": "IPA_Data_Scaling_Results.zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/component_bootstrap.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:component_bootstrap.csv",
+    "bytes": 11685,
+    "sha256": "fd21747539ba266ae3771634b58f62d5fd7ea9d84258f65723d7bfc3fd1a8d31"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/environment.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/EXPERIMENT_REPORT.md",
+    "origin": "IPA_Feature_Comparison_Results.zip:EXPERIMENT_REPORT.md",
+    "bytes": 1307,
+    "sha256": "da43a273d1daaf0904d075130c520bc9229c75fd90ed5560e06c8a68e714cffd"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/auc.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/auc.csv",
+    "bytes": 419,
+    "sha256": "14fe1b4da3a7cf201a35f4c4f12c673439f83d2bbac648fd9ae46fd109731723"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/comparison_plot.png",
+    "bytes": 153630,
+    "sha256": "5879949b5701cc5e05e16d97068f8ea35715c4ff576a4ca84b8c7d318c0537ba"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/completed.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/completed.json",
+    "bytes": 1958,
+    "sha256": "43deca8f2aaf2fad8d55589a1ebe01c04635860c863f17c49623da700be76559"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/configuration.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/configuration.json",
+    "bytes": 551,
+    "sha256": "d80f78bf8c4ef6d1a22770b6b6e67967a37370f0debb1a32a0da6a7071063468"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/confusion_matrices.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "f05fd374fce039afc4ebb620a44d84b0655d165f4fa8a4fe279023a2b59aac75"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/confusion_matrices_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/confusion_matrices_plot.png",
+    "bytes": 92160,
+    "sha256": "32abe5454dfc04967ea4181e2ae57601c7c0e49842400530798a72b48127a073"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/latency_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/latency_summary.csv",
+    "bytes": 2400,
+    "sha256": "3b586d3a54db375888e26afa0e893f66cf0ef6c6b4538b82e5de734813f444f3"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/metrics_detailed.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/metrics_detailed.csv",
+    "bytes": 2004,
+    "sha256": "1d32b4f6abb2c54f4747160ba018220aa234eaf1ce4bd056d5eaa738adfff83e"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/metrics_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/metrics_summary.csv",
+    "bytes": 596,
+    "sha256": "be464ee25cd165c0838c55e554e2367a93428164b6d2435c68b68e631504533d"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/resources.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/resources.json",
+    "bytes": 897,
+    "sha256": "d22d7e4518308d82d039229e5bdc9bc2effd76f9c3b4942b6056f18a990cdbab"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/roc_tradeoff_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/roc_tradeoff_plot.png",
+    "bytes": 73025,
+    "sha256": "46bc6fa4bd01c549b791beab91bef767743843cd7f7c2743536b076e6b6a9663"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F0/roc_tradeoffs.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F0/roc_tradeoffs.csv",
+    "bytes": 405649,
+    "sha256": "e8c384388c62a70b7bc57edb5147dcd0fb17a23232a1309807286134969c8690"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/auc.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/auc.csv",
+    "bytes": 417,
+    "sha256": "76723c2f2fb25051a91ec01be4043ac863bc202784c29eb7728027b0b8b378c0"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/comparison_plot.png",
+    "bytes": 151047,
+    "sha256": "ccdc0fe3af02929f3e91f2ba142f8ffb75ae987b90235015c27965dc28f08bb5"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/completed.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/completed.json",
+    "bytes": 1958,
+    "sha256": "234a1954064360c4a2e66c9b0f163a676e5ac2238bf02fb5f8de3a2b02e1277d"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/configuration.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/configuration.json",
+    "bytes": 551,
+    "sha256": "c2b7e78b8d2b22148b7e3b36063a162cc6a19c29af88a8c50bb86be04c70726b"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/confusion_matrices.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/confusion_matrices.csv",
+    "bytes": 443,
+    "sha256": "e9c17056458b36f3770fdea2b48a6aa8067020eed5cd95fb248709c46d9c4060"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/confusion_matrices_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/confusion_matrices_plot.png",
+    "bytes": 92536,
+    "sha256": "353aa4db25a7ecf54238f2ef0fccb2f172143f2641822df749760a288e8cb4fe"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/latency_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/latency_summary.csv",
+    "bytes": 2423,
+    "sha256": "5c001c5f1b2625cce2587f15026d745228c08fa4366f9df99afb901b40a4f43e"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/metrics_detailed.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/metrics_detailed.csv",
+    "bytes": 2016,
+    "sha256": "a647b96b30e0b24908c83614aac37d685fcbfd731da1d5af71c70737ce809793"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/metrics_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/metrics_summary.csv",
+    "bytes": 603,
+    "sha256": "f27c84e99f8868b94fbe1acaf346941346f693a057c84d1f2766afe325ffd7c5"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/resources.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/resources.json",
+    "bytes": 900,
+    "sha256": "a4d18277cbbc9bcfdaf3f6b0d40beaa1fc468630a88c9a1b6a79595e5ab54da7"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/roc_tradeoff_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/roc_tradeoff_plot.png",
+    "bytes": 71908,
+    "sha256": "3dce99316cc99b042f8dbf2c69cf98a096e426ed2f53a7e83de6b1f43bedee75"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F1/roc_tradeoffs.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F1/roc_tradeoffs.csv",
+    "bytes": 393366,
+    "sha256": "1cb6385883d34850c218ac3f027b7de171a9fd33bdbfb9a1a981062cb141d487"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/auc.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/auc.csv",
+    "bytes": 419,
+    "sha256": "02bd836dd7dbbb4bb62427df54f036ceb0408e1646ef77d462865a890f696e2e"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/comparison_plot.png",
+    "bytes": 154382,
+    "sha256": "4f973e9457f6f8b261e394a209fa7e05168e4575cc0eee06b970c7f2699399d4"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/completed.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/completed.json",
+    "bytes": 1958,
+    "sha256": "2f9be924efdaac247b18d0292befd1478de1767f3d86b06e4878b8065bafd62a"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/configuration.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/configuration.json",
+    "bytes": 551,
+    "sha256": "69d1a23e9ce3587f8948eb096cf8492054c682f53a41a66dfc695785627858cb"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/confusion_matrices.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/confusion_matrices.csv",
+    "bytes": 442,
+    "sha256": "5a03eadb4242b5307d10f85201b9cc919d6217ce87d217ec59baf3680e41268e"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/confusion_matrices_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/confusion_matrices_plot.png",
+    "bytes": 90694,
+    "sha256": "ab7be0cf5e90cc7b0dd6d90d45297646125a80737508459a9c116ea9a6fcd531"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/latency_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/latency_summary.csv",
+    "bytes": 2417,
+    "sha256": "2bad1bd338b2b7cff91d1d01d361fda964e4078124f7dbb79098c90b112ad938"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/metrics_detailed.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/metrics_detailed.csv",
+    "bytes": 2003,
+    "sha256": "9e7420b3e57943579877e0eae37e7af138af867087aa5e60661258ccc4ba99bc"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/metrics_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/metrics_summary.csv",
+    "bytes": 603,
+    "sha256": "395417c16bf0d360deba1437a887fdc0a6ed7843e6b44939cb04a6940e4262af"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/resources.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/resources.json",
+    "bytes": 900,
+    "sha256": "53e6fc59977f42e8c32104457111168d03c2308434934f1aca68876d1f113735"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/roc_tradeoff_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/roc_tradeoff_plot.png",
+    "bytes": 69408,
+    "sha256": "d3c6ac77e50b4888ae198eac98da0f562a8eb9c748f27e48d137e40adf40fdac"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F2/roc_tradeoffs.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F2/roc_tradeoffs.csv",
+    "bytes": 406279,
+    "sha256": "bd85bf53e2fad67dd171dd7b2a80678e7c364ef647fa49595165cccc66a1e3a5"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/auc.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/auc.csv",
+    "bytes": 417,
+    "sha256": "61db4cf341f6c5f4ab52249102752696715beca0bf927118fff27a57e3d5dd9a"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/comparison_plot.png",
+    "bytes": 152145,
+    "sha256": "d3251360e88551c1f58f3e8319e7f75fb76ffa63eaafb1afe4483ffd136fec29"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/completed.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/completed.json",
+    "bytes": 1958,
+    "sha256": "3c1cafffeefbe446ccdd0f4a2cb64f86755e6921338e1b0ba93b062971ac90d7"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/configuration.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/configuration.json",
+    "bytes": 551,
+    "sha256": "a45c7632ed7f06da626bca598c392b0d3fd9d8c79840a7b5ae1dfa9338ec47c4"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/confusion_matrices.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "97b1553c69377ca5fe90e67088b612f3e96f4f3eb9084cfe0cc24981ca098b25"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/confusion_matrices_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/confusion_matrices_plot.png",
+    "bytes": 90881,
+    "sha256": "69d04befb2fe5d0fc05cb328815487abadfa3736a9bc6b1bc37b0b0dd55e29aa"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/latency_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/latency_summary.csv",
+    "bytes": 2428,
+    "sha256": "1c3609095840d88ca683a13dddeb2fba5b228d0926950a10c908e9e4706cfa5d"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/metrics_detailed.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/metrics_detailed.csv",
+    "bytes": 2022,
+    "sha256": "befa1a73ae2e15645fe7a30a97c77c51a62464753b86bc05564766763420541b"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/metrics_summary.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/metrics_summary.csv",
+    "bytes": 602,
+    "sha256": "e181ab0b790647b9a36842dd504668276f2b60298d0a1eedc6ab38c49f635044"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/resources.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/resources.json",
+    "bytes": 900,
+    "sha256": "509c61cb8936949490384852e839112cc81c68a99edcba3b19d7c87b8a66dc53"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/roc_tradeoff_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/roc_tradeoff_plot.png",
+    "bytes": 67702,
+    "sha256": "2a241db2a650c9bceecb70d521566c7c8f9939ab2c290c52e8dc7408c1906166"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/F3/roc_tradeoffs.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:F3/roc_tradeoffs.csv",
+    "bytes": 402887,
+    "sha256": "1052e35954b87c98e6b5b3a9933b830d974fb5d084da2a3aaca0d8fb58cf384e"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/feature_auc_comparison.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:feature_auc_comparison.csv",
+    "bytes": 1719,
+    "sha256": "7cf3f1891de5e19b7ee680d212ef0ab1829954797dfe840f51bcbc70d038e077"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/feature_configurations.json",
+    "origin": "IPA_Feature_Comparison_Results.zip:feature_configurations.json",
+    "bytes": 924,
+    "sha256": "fc5743e702ec2deb4541229a405eab647755c1078fc0ced3c222aefa2b7d2c2e"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/feature_latency_comparison.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:feature_latency_comparison.csv",
+    "bytes": 9813,
+    "sha256": "6e599bab564fc8a167ae327e58351193715061c8fb9004f2869816df29d6bf3b"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/feature_metrics_comparison.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:feature_metrics_comparison.csv",
+    "bytes": 7240,
+    "sha256": "ceb69526b8776830661c5c5e53ccecf365740f8e31dc327c63ba9918810954ab"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/feature_resources_comparison.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:feature_resources_comparison.csv",
+    "bytes": 1729,
+    "sha256": "d7b9802f609fad083ec768360d5f6b1ba3c7863574440e4bd4a90cdd1b9e0adb"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/paired_component_uncertainty_vs_F0.csv",
+    "origin": "IPA_Feature_Comparison_Results.zip:paired_component_uncertainty_vs_F0.csv",
+    "bytes": 8865,
+    "sha256": "cc5b6ded6d57e7b85721148cee292ed7807f5b4b545c5a65b8d4dd2e44b8c232"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/performance_comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:performance_comparison_plot.png",
+    "bytes": 246197,
+    "sha256": "92de0eec2089c39ebad717b8a7b71247c65cfc11e17c5620e5c482ed2d293bc6"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/requirements-resolved.txt",
+    "origin": "IPA_Feature_Comparison_Results.zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/resources_comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:resources_comparison_plot.png",
+    "bytes": 67717,
+    "sha256": "f4d538bea2199f86f3188982dcc283685f56eaf62f637b0321593e5763fef9d4"
+  },
+  {
+    "path": "results/phase3/IPA_Feature_Comparison_Results_project/security_errors_comparison_plot.png",
+    "origin": "IPA_Feature_Comparison_Results.zip:security_errors_comparison_plot.png",
+    "bytes": 235065,
+    "sha256": "c582f847e5e2abab7762bc3540211a3128762dbaa1b03c947f7fe2b53114203b"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/CNN_ARCHITECTURE.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:CNN_ARCHITECTURE.json",
+    "bytes": 10688,
+    "sha256": "3fe412a847a185b52279018dde46db94de4992f598d7f99a8851f9f98d949c46"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/cnn_auc_comparison.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:cnn_auc_comparison.csv",
+    "bytes": 2309,
+    "sha256": "a06b238ee4081b514656dccd500327da97a1858558034602232ffff4349ce509"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/cnn_latency_comparison.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:cnn_latency_comparison.csv",
+    "bytes": 14172,
+    "sha256": "536fe8ea07f71e09a4aa28853a9bee559ab6be3fe7f076a42fdd0d123a8af5f0"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/cnn_metrics_comparison.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:cnn_metrics_comparison.csv",
+    "bytes": 8962,
+    "sha256": "113d98c3a4c0621fd089832abdbd365ca37c051fc1c37f7d3e3b0bdf14b8c963"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/cnn_resources_comparison.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:cnn_resources_comparison.csv",
+    "bytes": 1497,
+    "sha256": "c20a1586c5ee5433a0323a6ffd772d279c92a43eaf0eee1a5e9f9416d3ba6fa4"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/cnn_seed_variability.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:cnn_seed_variability.csv",
+    "bytes": 2875,
+    "sha256": "2d16813360e49d3a5855d93bde1c0e3aa119244fe2c9ce98d8bb31e177a21d0c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/component_bootstrap.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:component_bootstrap.csv",
+    "bytes": 14697,
+    "sha256": "b63474a8cb7230240ff7e90bca86a14fe9ec5cf021da50489d9fc9c9b6914cda"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/auc.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/auc.csv",
+    "bytes": 419,
+    "sha256": "14fe1b4da3a7cf201a35f4c4f12c673439f83d2bbac648fd9ae46fd109731723"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/comparison_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/comparison_plot.png",
+    "bytes": 153630,
+    "sha256": "5879949b5701cc5e05e16d97068f8ea35715c4ff576a4ca84b8c7d318c0537ba"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/completed.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/completed.json",
+    "bytes": 2095,
+    "sha256": "90757b3940d67ae541931107607fa482cac108cdc094d7a9c1a2cdd783786400"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/configuration.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/configuration.json",
+    "bytes": 989,
+    "sha256": "523c122412b1d62e652301f1d3e9f8a5100b4c505c4bbd6fd501fc2d90266eb4"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/confusion_matrices.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "f05fd374fce039afc4ebb620a44d84b0655d165f4fa8a4fe279023a2b59aac75"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/confusion_matrices_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/confusion_matrices_plot.png",
+    "bytes": 92160,
+    "sha256": "32abe5454dfc04967ea4181e2ae57601c7c0e49842400530798a72b48127a073"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/det_curves.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/det_curves.csv",
+    "bytes": 524417,
+    "sha256": "f241b20de4b39ca4d10e8949dab9277e7f537d9428ed9a99c44072fb36aaa358"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/det_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/det_plot.png",
+    "bytes": 45448,
+    "sha256": "f49a8275b536033161762277f574f4490c7f9a97b42f8560545a9678d3027230"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/latency_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/latency_summary.csv",
+    "bytes": 2726,
+    "sha256": "2f825357677d1a0277fdeef653e959a71eebd46ed2bf1fad77f7e630e3f16273"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/metrics_detailed.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/metrics_detailed.csv",
+    "bytes": 2010,
+    "sha256": "86303fd9bf7690b1d571ac914109a9eec0847a98b6c0b6f1838611e3b2dabdae"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/metrics_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/metrics_summary.csv",
+    "bytes": 593,
+    "sha256": "b67df99f4a8391bb9a49f5033abc10379a6fdf1e194eda14e0ae956bb7e2e482"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/resources.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/resources.json",
+    "bytes": 776,
+    "sha256": "64a91c6177849876e6e41871b7397ae489d79590be3a0e5794da5b3732b5dc56"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/roc_tradeoff_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/roc_tradeoff_plot.png",
+    "bytes": 73025,
+    "sha256": "46bc6fa4bd01c549b791beab91bef767743843cd7f7c2743536b076e6b6a9663"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D0/roc_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D0/roc_tradeoffs.csv",
+    "bytes": 405563,
+    "sha256": "3bfeeebe789bb77db55cf6af8e51fff3222b7efed635cf6d316c9c2a2cbbbed1"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/auc.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/auc.csv",
+    "bytes": 417,
+    "sha256": "76723c2f2fb25051a91ec01be4043ac863bc202784c29eb7728027b0b8b378c0"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/comparison_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/comparison_plot.png",
+    "bytes": 151047,
+    "sha256": "ccdc0fe3af02929f3e91f2ba142f8ffb75ae987b90235015c27965dc28f08bb5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/completed.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/completed.json",
+    "bytes": 2095,
+    "sha256": "f5d2944ecd72e545748c8b681a0a6b4789e5b15cbd92071ccc422c7960be3a2f"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/configuration.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/configuration.json",
+    "bytes": 989,
+    "sha256": "09c3121b64e5242850b0847e26d889109bd6e15ce5c116dec84715b0a71d1cf4"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/confusion_matrices.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/confusion_matrices.csv",
+    "bytes": 443,
+    "sha256": "e9c17056458b36f3770fdea2b48a6aa8067020eed5cd95fb248709c46d9c4060"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/confusion_matrices_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/confusion_matrices_plot.png",
+    "bytes": 92536,
+    "sha256": "353aa4db25a7ecf54238f2ef0fccb2f172143f2641822df749760a288e8cb4fe"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/det_curves.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/det_curves.csv",
+    "bytes": 512376,
+    "sha256": "10a50c9337b9ed71c068f9e03e3126a9a0470c9e294aa8704f3e37a2d475ea1f"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/det_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/det_plot.png",
+    "bytes": 45248,
+    "sha256": "9bfb2020bd22371eb36f92431e1bb89d0124c1ebf334aea0869012f245a52dc6"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/latency_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/latency_summary.csv",
+    "bytes": 2759,
+    "sha256": "f8f849e4ade3a1279b05870158231a70265547015977a546eccf8fdc99da984c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/metrics_detailed.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/metrics_detailed.csv",
+    "bytes": 1988,
+    "sha256": "854f5934497fffaa25c2b9d0ed9462ecf45bc82175970e7afdbff1853adb8640"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/metrics_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/metrics_summary.csv",
+    "bytes": 603,
+    "sha256": "57ebfe669872318a929c401b14ff178b419d218ba1a554abd023b39128686669"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/resources.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/resources.json",
+    "bytes": 773,
+    "sha256": "0cce2b1a4ebaae6eb22dd6fbeefda8cd15e285e499e048873ee5921c7000eeee"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/roc_tradeoff_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/roc_tradeoff_plot.png",
+    "bytes": 71908,
+    "sha256": "3dce99316cc99b042f8dbf2c69cf98a096e426ed2f53a7e83de6b1f43bedee75"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D1/roc_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D1/roc_tradeoffs.csv",
+    "bytes": 393325,
+    "sha256": "218a1c1cd7a6e2d6cb5c85f1fb63695acb0af37758574d8ff3e444b681f1d6b3"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/auc.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/auc.csv",
+    "bytes": 418,
+    "sha256": "14226261b2bf9ff704965e6fee17bff06954a07c1a787b45f823a49ed642b5d5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/comparison_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/comparison_plot.png",
+    "bytes": 120761,
+    "sha256": "3601bdeaf89b8638906abbb4d0132361aeba6c7dbd0dfaec2facf376a0ef76e7"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/completed.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/completed.json",
+    "bytes": 5815,
+    "sha256": "aead5e28c6aebc9d85b6582991fc2d6847cab0092a67a333d43f1850cc1bc164"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/configuration.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/configuration.json",
+    "bytes": 1003,
+    "sha256": "a9d53a797232f0f5606facfddca68af9fe6e388bddd9bb343b90ec1cfc3914a2"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/confusion_matrices.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/confusion_matrices.csv",
+    "bytes": 429,
+    "sha256": "1e9c112398f83b671db03bff39397fed737416744b06557d9b93dcbb1d9ab31a"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/confusion_matrices_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/confusion_matrices_plot.png",
+    "bytes": 85833,
+    "sha256": "dd179cce0f6d45ee340e439d4a1fa63c4b4df01f22eeb06e3554ebd3c694cb7d"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/det_curves.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/det_curves.csv",
+    "bytes": 525121,
+    "sha256": "cfa19b5fee9ce5f4ea3b3c6b434cc44e3397af36b0aa515b6faa18e0aea9fc81"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/det_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/det_plot.png",
+    "bytes": 46308,
+    "sha256": "891146f272efac17432551432344057c3ca6f3a794f7a769eaea5d3dcb7af7a5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/latency_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/latency_summary.csv",
+    "bytes": 2742,
+    "sha256": "2b9c7d18b5d2f4fd751447ee55d056687273c0e3adda42ef9942b3d6999b1948"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/metrics_detailed.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/metrics_detailed.csv",
+    "bytes": 1851,
+    "sha256": "90a8d7e59242102bec95f7881b35d97f65a241c0d82415a149a1bb829107f877"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/metrics_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/metrics_summary.csv",
+    "bytes": 579,
+    "sha256": "8d8d33b586750480e2396a0899242e9f00faf20a9b03905f636e933fa15de7ef"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/resources.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/resources.json",
+    "bytes": 859,
+    "sha256": "8e27ad7e74639956b7f3181ee8b6af1c1f6c480654e8b211ae212b53ba430a31"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/roc_tradeoff_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/roc_tradeoff_plot.png",
+    "bytes": 69108,
+    "sha256": "36bcdd744b30a382bbd3bdbd3bde4ba4e73a4bac39e4f5fedae85babc07e6cf9"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/roc_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/roc_tradeoffs.csv",
+    "bytes": 404676,
+    "sha256": "d640d94fc69d8135bd8f8de6b46d1bbecfba28a72f426c273a64f083ae7f7740"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/epoch_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/epoch_history.csv",
+    "bytes": 4341,
+    "sha256": "f8241275f47060706d74f855ee908a742bd73881ee6296fd5fb85c131d511afa"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/final_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/final_refit/training_history.csv",
+    "bytes": 199,
+    "sha256": "96cc9a903ab477571fc8304227e72313859d6ca58c7b10ef2da64776f15ef18c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/final_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/final_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "9a20594ba60f48ff5144ce475687b028a55268fd76fce36c97686f5a7d3f38f5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_1_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_1_refit/training_history.csv",
+    "bytes": 201,
+    "sha256": "0a3fc43bf3a6d013481c7ecfef1e5441ffcc1ba4123dd734b1a2aaf7a2e12e0c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_1_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_1_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "184861913a573a9a7c8197f7f236cd4beae2c5dcd558ea131ea5fa84ef700491"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_1_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_1_selection/training_history.csv",
+    "bytes": 1170,
+    "sha256": "da117ca27334a892202b35402b95b0f04cc9809f310f8ebc15e58d5ca5816325"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_1_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_1_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "fe6dab16d593fc7e84b8e4a1ebeb8cf538f0c6b0dbed2e736fe50f1852a955b8"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_2_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_2_refit/training_history.csv",
+    "bytes": 200,
+    "sha256": "4ff6b959233c14ab93e3ed643c4a5fd9986570336f3143004573a42abcf90450"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_2_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_2_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "1407f7adcbc6910109392d2e93b5fc91acaf4f722287fe6d19aebc23ecccb18d"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_2_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_2_selection/training_history.csv",
+    "bytes": 1164,
+    "sha256": "cc85548edce9961ac8a242c2990317bb73919ce473d0b687d0ff6aed51b629a9"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_2_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_2_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "56ad83189b51f7b8ba0e4b3a179ea2c8af4257646b02354b380525650fe73588"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_3_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_3_refit/training_history.csv",
+    "bytes": 326,
+    "sha256": "aa80e1702bd5d33511de29ce5d4f3c104634edacd04902b8f1c188700c17cea2"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_3_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_3_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "2b6bc09cdf1356c72a1c03ab4b5ce1bf25d79512fdb66d8655857513c2fda985"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_3_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_3_selection/training_history.csv",
+    "bytes": 1377,
+    "sha256": "63c4c713191ba6fa97606ceb4cec1d288f8a1367d70a2c15bd6054480f53c3c0"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/fold_3_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/fold_3_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "68f8c6b09090ea8c7ecd8d7bb28c2b4cc7fc472c353a7cc84527d69cf5394cfc"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/training_curves_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/training_curves_plot.png",
+    "bytes": 101342,
+    "sha256": "5e1ee4e9c47d36247591218c4783b72a0c3b2f50f32c3a210b7540b81b00c88f"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed42/training/training_oof_threshold_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed42/training/training_oof_threshold_tradeoffs.csv",
+    "bytes": 116536,
+    "sha256": "7fa026a2eda79a518abec0b037487105d221025b050108eb0b40bc4ed3e9825b"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/auc.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/auc.csv",
+    "bytes": 419,
+    "sha256": "fd773d91fc8455143a7609f8944e7ada29b4fb6bf39bfe50e21ed115a754bc2c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/comparison_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/comparison_plot.png",
+    "bytes": 153439,
+    "sha256": "29ec49e7e695176bac363fd4f49bb137a295ed55259cdd748ae52b80ed596c6a"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/completed.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/completed.json",
+    "bytes": 6153,
+    "sha256": "38822da2782eec3ca59ca081b63b1aa71988c67d03810fbb302833ce0ac2869d"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/configuration.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/configuration.json",
+    "bytes": 1003,
+    "sha256": "1a60739312263038ff90716c7c3b4d9f96bb1808273c933f2c99ac203fd2cd6d"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/confusion_matrices.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/confusion_matrices.csv",
+    "bytes": 444,
+    "sha256": "393b583a563f6dd6a5f73218ff6ffae62a43554874075ce0a62debb7b8b3d069"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/confusion_matrices_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/confusion_matrices_plot.png",
+    "bytes": 92694,
+    "sha256": "894e8ec6a5a7080a55d808db9228e25586887d17000c318e4ad1441bdc921d15"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/det_curves.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/det_curves.csv",
+    "bytes": 523492,
+    "sha256": "dea75cec9f40d9916f7c2e909c74deeb0ea0e77fe9b52d7443e0a9f76abc55d8"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/det_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/det_plot.png",
+    "bytes": 46264,
+    "sha256": "316927543ffb2ec27d18d295d9a5168ba328e0215089c61f1b1a96d4405b1936"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/latency_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/latency_summary.csv",
+    "bytes": 2739,
+    "sha256": "85b237b537feaa420debc8d1283025ee3334ed0ab3fe4f1fb0bb13834d0252ec"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/metrics_detailed.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/metrics_detailed.csv",
+    "bytes": 2033,
+    "sha256": "471f02a5e3496bba22c149e271799e1ca3cd3cbb28e68d5735aefd419d924e51"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/metrics_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/metrics_summary.csv",
+    "bytes": 594,
+    "sha256": "4cd8ee7010ca751ad57531f9cb6030c417e2da0ab3ca8db368edd0060f5ee303"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/resources.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/resources.json",
+    "bytes": 859,
+    "sha256": "4e605a8bc6be1bf45eb25442ed91f9f6ee874b2bbd2357a9c63858faca94c032"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/roc_tradeoff_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/roc_tradeoff_plot.png",
+    "bytes": 70917,
+    "sha256": "d61b031af34101f4dc3e891b92ab1c757b2d70b83aed9f25f08511aac56599e8"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/roc_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/roc_tradeoffs.csv",
+    "bytes": 405109,
+    "sha256": "4b2f61716a16880df1ee52dc99395d787784cf8a5d509a5deea6129080f7625f"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/epoch_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/epoch_history.csv",
+    "bytes": 4768,
+    "sha256": "64c44c25e2e3d15c5eef878455bfe11e7174adeefee0489707a4fcc4a5c6d4c4"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/final_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/final_refit/training_history.csv",
+    "bytes": 261,
+    "sha256": "31078f48985e04ce83519aaa61a7089c0aacc7cf2d9db4653926fac8e19acdbf"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/final_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/final_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "446dbd4876c515e59f984255e3f18ebb50f36a346df5888165f6cd9516b09e50"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_1_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_1_refit/training_history.csv",
+    "bytes": 262,
+    "sha256": "e907f237c0f5047f5e01204307c0a97b05ff96085b262f5d666dfeba217cc872"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_1_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_1_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "704c975c43274dcf6e53ef5e86e260eb3d65b2821ed202eb356e6097b7877d6c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_1_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_1_selection/training_history.csv",
+    "bytes": 1260,
+    "sha256": "285f8cafcb9dd75ed3299428193f3767a783b3a0cf3126137ca4902a01a28ab3"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_1_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_1_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "4cb962b1750d337bd8de224b00e99e827cff69e3cd24e21dc979c8579d675f9a"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_2_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_2_refit/training_history.csv",
+    "bytes": 326,
+    "sha256": "2c07fa1f77fd5ce4006a8f4dcc3cdd4b524940cf776b45f16cb7520f1c26fe6c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_2_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_2_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "5d3a08a410c90d9c0d21502bff2fde68d75d1dd0209401e7f906c75f70e4ae5d"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_2_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_2_selection/training_history.csv",
+    "bytes": 1372,
+    "sha256": "89e09e993604e142184f0539041a3165b2d11b41c1dadf34f1b35abb1bde6b5f"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_2_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_2_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "a504738e15616520d750c926bb14a50f6177cd130c666807345b96f491498bf2"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_3_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_3_refit/training_history.csv",
+    "bytes": 264,
+    "sha256": "8220ea3a01a93e27b2a705008c3973562e776bf976c52184d511169399c505a5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_3_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_3_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "8888fbd323ec6a6c42d6aad344c3703193c61858d2b4692554c41a5e9ca1efc3"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_3_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_3_selection/training_history.csv",
+    "bytes": 1256,
+    "sha256": "117f49151ee936f99ac273d0519fa4a1e88001a73d2750a0dec110c2dd930c3f"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/fold_3_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/fold_3_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "94191e6694bcd8a08fab232d0089482b83e00cb6ea124dc08e31c0f63c333b9a"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/training_curves_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/training_curves_plot.png",
+    "bytes": 112894,
+    "sha256": "efdaeef140756555babb0da3a21e7b2c44a63a5c95112edc878e7f675cb38b76"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed43/training/training_oof_threshold_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed43/training/training_oof_threshold_tradeoffs.csv",
+    "bytes": 117674,
+    "sha256": "92da2f6f3a4cd29d0fec620aa91e61d0effd75544d2689e358fae01d5cd96379"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/auc.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/auc.csv",
+    "bytes": 418,
+    "sha256": "af2472d5cdba13ac3d18e99afaf96c1e895557c1cfcea7cdc592d79f5e17ae13"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/comparison_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/comparison_plot.png",
+    "bytes": 153261,
+    "sha256": "e69fbf8657561ee292095b6e50aa882e5064fef46e065fbb3ee1c3cc5cfed588"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/completed.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/completed.json",
+    "bytes": 5815,
+    "sha256": "1a0f6241b7a83bdc541c2058685513cd1ace9701f33b1079e558f6f7eaf5026e"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/configuration.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/configuration.json",
+    "bytes": 1003,
+    "sha256": "22128052906d82fd7a0ba4f489a7449acc96aec5e2c3bb7326a2936b9f49e32a"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/confusion_matrices.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/confusion_matrices.csv",
+    "bytes": 440,
+    "sha256": "cab42a6ad9590c64e3ff87c9ee75c0153de8fb132c4d730ff080a45089716ac5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/confusion_matrices_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/confusion_matrices_plot.png",
+    "bytes": 92372,
+    "sha256": "4ed9176fb146abe59a82b4a9173d73e785b584bbadd15c1e10593b4355b37b7b"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/det_curves.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/det_curves.csv",
+    "bytes": 523582,
+    "sha256": "4309523edcda94c9e231f98e4dcf08cbd4f81dc4ee38e3750e61f97e20eb933b"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/det_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/det_plot.png",
+    "bytes": 46310,
+    "sha256": "6ed782cb9e998390fbac0202239f38796f11baa8eb1283fc230fc4e3e4dd52e1"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/latency_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/latency_summary.csv",
+    "bytes": 2739,
+    "sha256": "84a34e114ce6b39ddd8c31071a57e3c516e13274965bb1c2a6636eea07042af7"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/metrics_detailed.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/metrics_detailed.csv",
+    "bytes": 1991,
+    "sha256": "aa56d2eddac1de2706d56ab5341ae600e5b9ad31644ae5d7b25a0c70a4521fa7"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/metrics_summary.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/metrics_summary.csv",
+    "bytes": 593,
+    "sha256": "7b22dde741dbdd234205b8b976f75ee77ace02f31e34388967f61ae5f5d59dbb"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/resources.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/resources.json",
+    "bytes": 859,
+    "sha256": "eb21f76c5b04cbbb4e2d88a2482be4c06c5faabe275e28a2becaee0176df47c6"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/roc_tradeoff_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/roc_tradeoff_plot.png",
+    "bytes": 69237,
+    "sha256": "2e33b8dbe58f348a19294052484396707997e28f4ad00d3c6b5385a38b410308"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/roc_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/roc_tradeoffs.csv",
+    "bytes": 403868,
+    "sha256": "3366fbe966b77d3586470a8437aaa0fffa712ab4c6e3b8fc203aab2e5b148d5e"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/epoch_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/epoch_history.csv",
+    "bytes": 4296,
+    "sha256": "42a75298b7147b3a76f6b15f7ec93e0be561614dff0ffb7f9f378ab3eafc8474"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/final_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/final_refit/training_history.csv",
+    "bytes": 200,
+    "sha256": "657fbad2dd86c343c6a416719063e0cf29162f3bedf7fb7d8618e1f1047efbe3"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/final_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/final_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "ae30be3d3315078174a156c657ba398dc092787371b748c5272492211843ed95"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_1_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_1_refit/training_history.csv",
+    "bytes": 197,
+    "sha256": "fc29d51803c2644dad6465b81efbe94745d52c6b80b66d16690c438f26ff66e5"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_1_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_1_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "0f6c300f504ff6d6f8d31daf4618b426062b704669615e38fee446e2d3ac9c8c"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_1_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_1_selection/training_history.csv",
+    "bytes": 1162,
+    "sha256": "58fe65235f57e494407daf9c9c59ae90f73146fdf2446e6f9534d4aeab20a196"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_1_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_1_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "860a542e949a7aa8749a5405c794774b5dc74e10da04fd0bead4f8bfafc8f4c7"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_2_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_2_refit/training_history.csv",
+    "bytes": 200,
+    "sha256": "6a9597bff1696035433b9244ed7d5ec02845d7df17178f730802bd27ecf23e14"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_2_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_2_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "6e9eb74e956bd91972b429780ebd818c238399964138376421d6f6a96eaa55d7"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_2_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_2_selection/training_history.csv",
+    "bytes": 1172,
+    "sha256": "b219fe8c3a9ac9247e98776f03b29935b4a1bb2d026b332469ee69e0bb2e0fd6"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_2_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_2_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "1df231f603c52a3d442e8bca19d0846a733dec76f9526e46e051a443e9493151"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_3_refit/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_3_refit/training_history.csv",
+    "bytes": 325,
+    "sha256": "b97c30da59779aed071b652d4b292d1abbbbed18fff55412a20b7e52f4c12747"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_3_refit/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_3_refit/training_state.json",
+    "bytes": 192,
+    "sha256": "eb2d0cb5ac73a78feecf3b8fea23855c3977ecf4f9c21e5325f1dfa33cea5edf"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_3_selection/training_history.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_3_selection/training_history.csv",
+    "bytes": 1344,
+    "sha256": "9e41b27ba87422a686496e7735ede62b205b14e7554aa6a2d419829bdca76e4d"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/fold_3_selection/training_state.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/fold_3_selection/training_state.json",
+    "bytes": 192,
+    "sha256": "02eddc2712d3c39a924b6ea0f5788e0a369c7f6ceded3b4ced146479edb5f542"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/training_curves_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/training_curves_plot.png",
+    "bytes": 113635,
+    "sha256": "eef87a1ea49e99c3878283eea7e4a0f8b2c996208e51be9556ec5347650cc701"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/D2_seed44/training/training_oof_threshold_tradeoffs.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:D2_seed44/training/training_oof_threshold_tradeoffs.csv",
+    "bytes": 116613,
+    "sha256": "8c8fc93ee38d2a9d2461e0cc5019afb42095baaeae528046bc2986a994873553"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/environment.json",
+    "origin": "IPA_CNN_Comparison_Results.zip:environment.json",
+    "bytes": 308,
+    "sha256": "aa1d81c3d20b1de57951db53ee8595e20226d99a7c23a0ea8d4993b2291c8849"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/EXPERIMENT_REPORT.md",
+    "origin": "IPA_CNN_Comparison_Results.zip:EXPERIMENT_REPORT.md",
+    "bytes": 9626,
+    "sha256": "403c0aa0841e438409c8bfeaf6717be4261643a4b2fa8d64bfdcc4ad01aeb124"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/paired_component_uncertainty_vs_D1.csv",
+    "origin": "IPA_CNN_Comparison_Results.zip:paired_component_uncertainty_vs_D1.csv",
+    "bytes": 12498,
+    "sha256": "e5e9c6ed5027bfc960c8bc62730c19dfd36ddd2c2d98e732be97d3ca70e41080"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/performance_security_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:performance_security_plot.png",
+    "bytes": 240592,
+    "sha256": "290f443f233396da19ac976f855412c898d7dec5917ad281974372c48ed85333"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/requirements-resolved.txt",
+    "origin": "IPA_CNN_Comparison_Results.zip:requirements-resolved.txt",
+    "bytes": 17916,
+    "sha256": "2545f2123b419693fbc631c6a8281a151818b9a6bc6a9d3c2a93e27054801a9a"
+  },
+  {
+    "path": "results/phase4/IPA_CNN_Comparison_Results_project/resources_plot.png",
+    "origin": "IPA_CNN_Comparison_Results.zip:resources_plot.png",
+    "bytes": 76297,
+    "sha256": "1f93654e5f18ade75d7a22283aad9d9ff64182d2dc5e7dec1f9645fb781c380b"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/accuracy_latency_security_plot.png",
+    "origin": "IPA_Retake_Optimization_Results.zip:accuracy_latency_security_plot.png",
+    "bytes": 74599,
+    "sha256": "4a3486160bdc838f1d33887ac19b6362d3d14ac8a62032a7e61720bb7a06b957"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/component_bootstrap.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:component_bootstrap.csv",
+    "bytes": 71111,
+    "sha256": "f47216dd9e7e68006bde5a339d219d787aaebefcd1de7d6d07f5e75fa9e043de"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/computational_resources.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:computational_resources.csv",
+    "bytes": 6936,
+    "sha256": "db281597916fddb20dfa50d80ad4aac7642fc5f6f7b0071603c2fb7de8be5a3f"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/confusion_matrices_plot.png",
+    "origin": "IPA_Retake_Optimization_Results.zip:confusion_matrices_plot.png",
+    "bytes": 96811,
+    "sha256": "9378276de51a3fd2356a63980aae5c28540ca224faa1f2df0a467a3b9f7a8fa1"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/development_operating_points.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:development_operating_points.csv",
+    "bytes": 9625,
+    "sha256": "5edb20790c037a15ac60a110c7c702f829f0bfa32be3e26c2929319af1a36de3"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/environment.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:environment.json",
+    "bytes": 308,
+    "sha256": "d87776e1c6570e97422d6f4761744becb3a3de0d77263695ffcb4e8af9d01b56"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/environmental_comparison_plot.png",
+    "origin": "IPA_Retake_Optimization_Results.zip:environmental_comparison_plot.png",
+    "bytes": 129501,
+    "sha256": "e592a8b3374934acab3c7b98663e8fd1cc5a58bfccd0d756a6af726cb77187d2"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/error_vs_retake_plot.png",
+    "origin": "IPA_Retake_Optimization_Results.zip:error_vs_retake_plot.png",
+    "bytes": 94218,
+    "sha256": "395e059bd918727dc9650e4c9fcf4e5cc53665847b7fbb4eb16f5bbda88cd11c"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/EXPERIMENT_REPORT.md",
+    "origin": "IPA_Retake_Optimization_Results.zip:EXPERIMENT_REPORT.md",
+    "bytes": 16509,
+    "sha256": "0e6bcf7ca54af8620fe9cfcc70f1771688c5bc396a4820d77c4d2b789a32fd4f"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/frozen_policy_configuration/training_policy_candidates.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:frozen_policy_configuration/training_policy_candidates.csv",
+    "bytes": 84489,
+    "sha256": "8be8fb23d0023c948757f75acbbf66c744b57ce4d1cbcfcd7efc7785befd94b0"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/paired_uncertainty_vs_R2.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:paired_uncertainty_vs_R2.csv",
+    "bytes": 67518,
+    "sha256": "450d8cab2862e6f3360320590bc366c8d9b3955e66f572e2f81191cb024995cf"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R0/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R0/confusion_2x3.csv",
+    "bytes": 231,
+    "sha256": "c3cbbdb92c5bec8fc812302bf1de409531952ed42e0ece561b535aa0a3c25480"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R0/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R0/metrics.csv",
+    "bytes": 2330,
+    "sha256": "ffd2573115f6ead8b35126f514ef76a7e8a2548880caa1720edb3e8fba1ee520"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R0/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R0/resources.json",
+    "bytes": 559,
+    "sha256": "2eab066a832c4816cbf97819ce8cdb929d9c54125141587f7ec695b918fb552e"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R1/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R1/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "82466ce0fbdc5d011d8ccbbb72c3452e1715e120c9f9359ba2bdbc4ee5758dc0"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R1/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R1/metrics.csv",
+    "bytes": 2363,
+    "sha256": "b91f918fde85d4dda1378e4f97a5617271f635f78da67d610b9f159aea310bc3"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R1/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R1/resources.json",
+    "bytes": 559,
+    "sha256": "64a1b97687ec0b55f7700a45754c0e7106f0fe77d5ffa3c54bd1cb2026fad34c"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R2/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R2/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "00d3bc9f3c09b2f8283384c4a66883f1245cda40a0c9217fe941e41659e1fbaf"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R2/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R2/metrics.csv",
+    "bytes": 2490,
+    "sha256": "8efc96ce519258c9b5ebe143e8873ddfff2f9c99fcfefad66cd9ff79b2d0313f"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R2/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R2/resources.json",
+    "bytes": 559,
+    "sha256": "9c93af673ff9ad43cebb7e8758d40946a7e8e93a122fa939d61dc66d56b8201f"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B20/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B20/confusion_2x3.csv",
+    "bytes": 231,
+    "sha256": "a1af9867d195a2eb78924f2b602ce0ea34e882150a7cf780ed7428a93a4a4217"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B20/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B20/metrics.csv",
+    "bytes": 2472,
+    "sha256": "91a9fbee670996d45d18aab05e0ed77a6aa651b1200786bb728a3b790e4f32d3"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B20/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B20/resources.json",
+    "bytes": 563,
+    "sha256": "b04dddec21438a1eb3ca12349e4482ab721bc8fb768658ec63fdf360d498966a"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B30/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B30/confusion_2x3.csv",
+    "bytes": 231,
+    "sha256": "7f173f3ccc7c32afca95b5b415e895ec8f0983cd32a7ce1a81756f5eb21d50f4"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B30/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B30/metrics.csv",
+    "bytes": 2486,
+    "sha256": "b191c10925319844f8228f71f9918cca33f768e4caa20d15b26b9422032b9f73"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B30/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B30/resources.json",
+    "bytes": 563,
+    "sha256": "09f4f58f8d51d682998b0bc5e6536421dbf5c375b3fd95b0279666eb83e5b6d2"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B40/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B40/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "7e4a877af968e529dfea7278f218e413cfc077a3865852d5d6528fff8ea14040"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B40/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B40/metrics.csv",
+    "bytes": 2468,
+    "sha256": "012e773f421851104ff3371ea3ff659f096ea96e1b92159913a76fd3ee1a2904"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B40/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B40/resources.json",
+    "bytes": 563,
+    "sha256": "e7d8a95ae84e4563ddac51f8bb627ee4fe761dda4d1ebd8254db7db1c97c849b"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B50/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B50/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "eb016608f67388e81d07365d48c20fe6fcb0576aa074b1fd3e211d5061dc80f0"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B50/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B50/metrics.csv",
+    "bytes": 2465,
+    "sha256": "d49c689d470780c2ae65726fc819b91b80ff080868adb8c609128eccf35c5b05"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B50/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B50/resources.json",
+    "bytes": 563,
+    "sha256": "3b2baea3c2c02c1d270cc6358a645f9ce484247b6db3952622d8d87aa2555d32"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B70/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B70/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "2b20ce31cde2f131f3de5b44ef7ff5a7aa246427d040fbcd1eee3e5629cf3870"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B70/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B70/metrics.csv",
+    "bytes": 2459,
+    "sha256": "6ae15ae55a9993d0661740b43a9e9dcccd0a3a549accfdb1eac8d6df6089bfb8"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R3_B70/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R3_B70/resources.json",
+    "bytes": 563,
+    "sha256": "15432694e9fccaf68520ee9ab6218e145191ba01c6359c4c965fd9e1c1796621"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B20/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B20/confusion_2x3.csv",
+    "bytes": 231,
+    "sha256": "a3b7d189bc84733e2f0663aaaff85053ffc885c0fb768f6c9f35c13fc571757e"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B20/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B20/metrics.csv",
+    "bytes": 2491,
+    "sha256": "54d9b310010b38b79ddb44110442ce540068a1b1fc9dd2b303ce59eefe7f5bb5"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B20/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B20/resources.json",
+    "bytes": 563,
+    "sha256": "e5aab3c5818de3a083ddfbd0017b5a791840cc843e758883f7491af3eb09de3d"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B30/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B30/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "184783217a181ebb1f4e89103950a0782c29b66f66e6a3dfd0340ef44c5ffb2f"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B30/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B30/metrics.csv",
+    "bytes": 2503,
+    "sha256": "e7888b116ac38bb30fc0fd1284454d970bfd063710a46ab71a8b43756839db30"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B30/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B30/resources.json",
+    "bytes": 563,
+    "sha256": "a4e723cc154f841986f352bd06358a4ff98e7590e547d52d993b072abac374cf"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B40/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B40/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "4e80c68484857a48d261d5040ed2430a093b0d3fb0208df1bb4099879822cc59"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B40/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B40/metrics.csv",
+    "bytes": 2481,
+    "sha256": "dd2e64fae905a8aa26eadb59e39179370104047e4bbc7b83029777f92ec98104"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B40/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B40/resources.json",
+    "bytes": 563,
+    "sha256": "f23f512113fcaaad81a71c4ba1d85b524f71b7090bb8425a2c86181d675de147"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B50/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B50/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "d252e42e8908cb88a2f1beb30f287c928ff430a9fd5500288e7c18bdf37d1232"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B50/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B50/metrics.csv",
+    "bytes": 2496,
+    "sha256": "d77581abc75f8bbda09c244eedef550a659039f140b945ace061c71ee7123689"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B50/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B50/resources.json",
+    "bytes": 563,
+    "sha256": "406cec620848ce3507d924f2e5f68dad93c93bb8167f2c07b743f891b02b2a1c"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B70/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B70/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "7bd1fef002f3c002df05c7b96f926f8717d3524d18db87da37399ca80b6712ac"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B70/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B70/metrics.csv",
+    "bytes": 2500,
+    "sha256": "64d43c7f00869aca531b355410728b12a99245312fa898ff8ebd72a097253d2a"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R4_B70/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R4_B70/resources.json",
+    "bytes": 563,
+    "sha256": "3498145bd0c77fc31e20b2e5aa974d4cbf48f61b643c34ab09d799920954d099"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B20/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B20/confusion_2x3.csv",
+    "bytes": 233,
+    "sha256": "7f6024c670d3c72d9731258119b1709265582d6ba0903de8b509647a1981450f"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B20/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B20/metrics.csv",
+    "bytes": 2574,
+    "sha256": "420265540993c98a5a7e5b1d82d8cecf799f836d7e2383c804f0f4c552e8ec0c"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B20/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B20/resources.json",
+    "bytes": 563,
+    "sha256": "c51f977638a602c33e86b3678a99e270a88893858f61a78e7906d2658cc68253"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B30/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B30/confusion_2x3.csv",
+    "bytes": 231,
+    "sha256": "f512e50a441a3028e436b1d5e191bacc168970d8544adff13a4d1352c1a6d013"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B30/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B30/metrics.csv",
+    "bytes": 2602,
+    "sha256": "a1445c4346c5e1623986e52b8855e1580186e33d6d39622a9a5d2e32cb0a74d8"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B30/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B30/resources.json",
+    "bytes": 563,
+    "sha256": "d96dbafab980bc71d9cb564a0d8745f8f111ec4cd096427d7b11f932060e14fb"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B40/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B40/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "bf52ea7d7c6d0d952b7c7648e9342ca77cf184123d031925236f32dbf5c078f8"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B40/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B40/metrics.csv",
+    "bytes": 2608,
+    "sha256": "405f1d17aefd5e6261ab95da309b5df2d5efc7e6dc8a1f6112f6e33eae6dfb77"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B40/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B40/resources.json",
+    "bytes": 563,
+    "sha256": "59ccfae7eb841bc0f24ea1e51bfeaa67d928165b4e121c797066f11899565b90"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B50/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B50/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "9b741e6c4acd1479dbe652e3d7db3704ed95c82010f7498cca55c8f5f2ba17f0"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B50/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B50/metrics.csv",
+    "bytes": 2581,
+    "sha256": "cc4bff1add22e0643e10621fe91f24209573eb3cdbbe97fd4adb9702aec85bb0"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B50/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B50/resources.json",
+    "bytes": 563,
+    "sha256": "1e442450fd3d5a7fa3ad8b85482423b2a886e7c943e85c98508df3814066d683"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B70/confusion_2x3.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B70/confusion_2x3.csv",
+    "bytes": 232,
+    "sha256": "4ce88eb38ff8d0d30679d79ab10ad3ba5414bd63789c09c1705b53cc51faa0d1"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B70/metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B70/metrics.csv",
+    "bytes": 2599,
+    "sha256": "123dfb088383ef01fcdeeb107cc28b3cb227e3c6ec12713535ea303e1aee6fa5"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policies/R5_B70/resources.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:policies/R5_B70/resources.json",
+    "bytes": 563,
+    "sha256": "16c9106522fa3044950c067211ca7d02dbea9770539c5393943586cb7f3d5225"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/policy_comparison_metrics.csv",
+    "origin": "IPA_Retake_Optimization_Results.zip:policy_comparison_metrics.csv",
+    "bytes": 36157,
+    "sha256": "10165bb140fbffbbe6d8005e44abf2955c947e849fc9193646940f5526a1bd16"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/quality_specifications.json",
+    "origin": "IPA_Retake_Optimization_Results.zip:quality_specifications.json",
+    "bytes": 777,
+    "sha256": "3972f69b356cb2c634ee431da1975448b153093c7c4227db67c77c2a1ad07176"
+  },
+  {
+    "path": "results/phase56/IPA_Retake_Optimization_Results_project/requirements-resolved.txt",
+    "origin": "IPA_Retake_Optimization_Results.zip:requirements-resolved.txt",
+    "bytes": 16040,
+    "sha256": "e7228b2fd4a9beed3c9dd81277082b63d00c827c0d300f0043b1e5e009171d01"
+  },
+  {
+    "path": "src/__init__.py",
+    "origin": "src\\__init__.py",
+    "bytes": 88,
+    "sha256": "e7558192595dcaf20a73092215d3572a3810578caccf76621a2ad7f88491b588"
+  },
+  {
+    "path": "src/cnn_model.py",
+    "origin": "src\\cnn_model.py",
+    "bytes": 4317,
+    "sha256": "8c35d47aa8cf8c4780649ecf1a290e33132bbc879c8a0d02ec2aa0cc6a76c93e"
+  },
+  {
+    "path": "src/cnn_runtime.py",
+    "origin": "src\\cnn_runtime.py",
+    "bytes": 38088,
+    "sha256": "2134f67796330b49e27d19b26ee02ecd80335c7f557c8db41275004d2dc24479"
+  },
+  {
+    "path": "src/cnn_training.py",
+    "origin": "src\\cnn_training.py",
+    "bytes": 13328,
+    "sha256": "cf7be792fc9be4e1104901444451522e70d2418d35bdfef9dfa3050b26e86139"
+  },
+  {
+    "path": "src/dataset_audit.py",
+    "origin": "src\\dataset_audit.py",
+    "bytes": 2360,
+    "sha256": "fa9ad9005c4a878be3b9917a755e7c3f13cd4322994badc4826dcc13d4090241"
+  },
+  {
+    "path": "src/evaluate.py",
+    "origin": "src\\evaluate.py",
+    "bytes": 12614,
+    "sha256": "403e7b219581b6d4f83d061fc11059df6994451508069cb12a22a0bd891f1ae3"
+  },
+  {
+    "path": "src/feature_comparison.py",
+    "origin": "src\\feature_comparison.py",
+    "bytes": 5279,
+    "sha256": "c48359514e6b0f88f2b2c6fbb2c503eb73d34be6f44ad7c92c13e8e11e613b74"
+  },
+  {
+    "path": "src/feature_runtime.py",
+    "origin": "src\\feature_runtime.py",
+    "bytes": 30369,
+    "sha256": "a06ccaa3e2eb6c4bc968f4b0110e9d93d8b74454dded5f12404eb76e80089d51"
+  },
+  {
+    "path": "src/features.py",
+    "origin": "src\\features.py",
+    "bytes": 5535,
+    "sha256": "22d7de40a5d0900476037c62f512260d9c1204131325d86f3e9ef62f57009bde"
+  },
+  {
+    "path": "src/generate_sample_data.py",
+    "origin": "src\\generate_sample_data.py",
+    "bytes": 13309,
+    "sha256": "e617923991c9c5e44c1ab6c0bfd028ff5fae660fd8b91c576f53ddb2a163f875"
+  },
+  {
+    "path": "src/historical_trace.py",
+    "origin": "src\\historical_trace.py",
+    "bytes": 18172,
+    "sha256": "e030964a36975117e5cc6652b22297308a092777ac948d33c4a527d229bc8822"
+  },
+  {
+    "path": "src/kaggle_baseline.py",
+    "origin": "src\\kaggle_baseline.py",
+    "bytes": 20137,
+    "sha256": "cc1a37371be61b1f0e1695df886a4dffa7dbb9ad2efd867725c26a0aa4f4b3d8"
+  },
+  {
+    "path": "src/model.py",
+    "origin": "src\\model.py",
+    "bytes": 7947,
+    "sha256": "a11c7beed62ab964a7c955ad427de73c4c901e58b81f58b4949bff1acb0067f0"
+  },
+  {
+    "path": "src/notebook_state.py",
+    "origin": "src\\notebook_state.py",
+    "bytes": 8583,
+    "sha256": "db4cbf8b8a36ec5f582a7752d0e25555285a3f66d34c366617c180e969854caf"
+  },
+  {
+    "path": "src/paired_baseline.py",
+    "origin": "src\\paired_baseline.py",
+    "bytes": 34446,
+    "sha256": "3672bef767a0f6135769e6688387eda4ab473acf5e5eecc80bc19e7d70a75717"
+  },
+  {
+    "path": "src/prepare_lcc_fasd.py",
+    "origin": "src\\prepare_lcc_fasd.py",
+    "bytes": 6757,
+    "sha256": "5fdbc23193d0b74f0e8eb51cb6465222ed0bc8503834b9f2e7c530b33c827096"
+  },
+  {
+    "path": "src/retake_policy.py",
+    "origin": "src\\retake_policy.py",
+    "bytes": 13121,
+    "sha256": "b1b63998238a7e19420cda06c620b24001884773f55015d2eea243754559a83e"
+  },
+  {
+    "path": "src/retake_quality.py",
+    "origin": "src\\retake_quality.py",
+    "bytes": 3739,
+    "sha256": "d6f3110ddcbdb8ea86a2352206052fcb6f7f8ff8480b2a420f3684622ddc724f"
+  },
+  {
+    "path": "src/retake_runtime.py",
+    "origin": "src\\retake_runtime.py",
+    "bytes": 42585,
+    "sha256": "acd464dc2bd7e7922358ff1170f3498970b0dbed9754a83d9efa9f9eef5176f9"
+  },
+  {
+    "path": "src/scaling_protocol.py",
+    "origin": "src\\scaling_protocol.py",
+    "bytes": 9338,
+    "sha256": "7db371edce398c3f02a99016593bdd4ed6ae560be87220b02bce2676ac4aa589"
+  },
+  {
+    "path": "src/scaling_runtime.py",
+    "origin": "src\\scaling_runtime.py",
+    "bytes": 29655,
+    "sha256": "a9a83c8054c1dce23ef7d9d312666576d68704ffea425d305d3f343637246ace"
+  },
+  {
+    "path": "src/training_runtime.py",
+    "origin": "src\\training_runtime.py",
+    "bytes": 6001,
+    "sha256": "91945a381efb80624f7aa05cc28a2427ad7df6f6034a91c1041e572b55d737bb"
+  },
+  {
+    "path": "src/webcam_demo.py",
+    "origin": "src\\webcam_demo.py",
+    "bytes": 7592,
+    "sha256": "55cfc42e29a2beca0fb5bf81fa23df3247f1b8cdad6c59541bb1de2727151ef7"
+  },
+  {
+    "path": "tests/test_cnn_comparison.py",
+    "origin": "tests\\test_cnn_comparison.py",
+    "bytes": 22018,
+    "sha256": "7ca79bb07bed257f3c7be0efa298f12c02fc2f2394067de1a3f792c84143c1f7"
+  },
+  {
+    "path": "tests/test_data_scaling.py",
+    "origin": "tests\\test_data_scaling.py",
+    "bytes": 19207,
+    "sha256": "6ffcfcea254f9d2ef39d5b68513de0a60223d976212f4024c87c5d1aa76e5ee2"
+  },
+  {
+    "path": "tests/test_feature_comparison.py",
+    "origin": "tests\\test_feature_comparison.py",
+    "bytes": 19902,
+    "sha256": "9aee48bc8e74e3dd5617b3d05b1cbdfe243834744700c10d4dd0c9c2a33d2490"
+  },
+  {
+    "path": "tests/test_historical_trace.py",
+    "origin": "tests\\test_historical_trace.py",
+    "bytes": 7816,
+    "sha256": "b592fedccb714eac5e6c61c393ac8ae041f860e7e1d263a5975109f57a14bcdd"
+  },
+  {
+    "path": "tests/test_kaggle_baseline.py",
+    "origin": "tests\\test_kaggle_baseline.py",
+    "bytes": 18697,
+    "sha256": "98d4f2983a5fb61d49f632afc5d4cfdc6039ce4d41276eb3f226e034ea3d81b6"
+  },
+  {
+    "path": "tests/test_paired_baseline.py",
+    "origin": "tests\\test_paired_baseline.py",
+    "bytes": 19593,
+    "sha256": "60e56240b96f70fb7113b22b3c3b32e4661f496e15ab5158f7beb3c81a4d8654"
+  },
+  {
+    "path": "tests/test_retake_optimization.py",
+    "origin": "tests\\test_retake_optimization.py",
+    "bytes": 26423,
+    "sha256": "897c404f754a14aa10988d9695c372d52527f3be52ce2e383fd7ce524166aee6"
+  },
+  {
+    "path": "tests/test_training_runtime.py",
+    "origin": "tests\\test_training_runtime.py",
+    "bytes": 4403,
+    "sha256": "ea5ea231b1cd69924dff4091eca6f5495ca59f2cf37e6d443014b87f78594f8c"
+  },
+  {
+    "path": "tools/build_cnn_comparison_notebook.py",
+    "origin": "tools\\build_cnn_comparison_notebook.py",
+    "bytes": 9372,
+    "sha256": "edc7821dcb9678791fde6e65e6a35af0151c49378225c7a67cd11d1ea68950d3"
+  },
+  {
+    "path": "tools/build_data_scaling_notebook.py",
+    "origin": "tools\\build_data_scaling_notebook.py",
+    "bytes": 9870,
+    "sha256": "fe33326dee59c0568f6ad56bdf92890e1d12f5d3f1482e11469ec68c4f4d33a3"
+  },
+  {
+    "path": "tools/build_feature_comparison_notebook.py",
+    "origin": "tools\\build_feature_comparison_notebook.py",
+    "bytes": 9168,
+    "sha256": "f812dbff8d43cd21a27a3c2544ffb91dca668cef3464214f7171c53ed4208eb6"
+  },
+  {
+    "path": "tools/build_kaggle_notebook.py",
+    "origin": "tools\\build_kaggle_notebook.py",
+    "bytes": 18086,
+    "sha256": "de1cb1124b11c4dbbe91adc0f9c3acb1bdd8339d37d6561b1a8332f358dff067"
+  },
+  {
+    "path": "tools/build_retake_optimization_notebook.py",
+    "origin": "tools\\build_retake_optimization_notebook.py",
+    "bytes": 9336,
+    "sha256": "0a3f5d4957c62d4702fb01e3952521c63e1986feb1d06f9d4f86519032eacedb"
+  },
+  {
+    "path": "tools/investigate_historical_sources.py",
+    "origin": "tools\\investigate_historical_sources.py",
+    "bytes": 12932,
+    "sha256": "a09d26b86c90cdf69e1f534467a0f3c1536c002319297c875a959ff51203a843"
+  },
+  {
+    "path": "tools/validate_cnn_comparison.py",
+    "origin": "tools\\validate_cnn_comparison.py",
+    "bytes": 2841,
+    "sha256": "829342401cd03e334b80bf31e800e9c3c47c086a45c0591543df801ef6513900"
+  },
+  {
+    "path": "tools/validate_feature_comparison.py",
+    "origin": "tools\\validate_feature_comparison.py",
+    "bytes": 2828,
+    "sha256": "cab689c8bde46aa10ae02335d8d1e5da153a34eaa5071b587ae7844df24db28b"
+  },
+  {
+    "path": "tools/validate_retake_optimization.py",
+    "origin": "tools\\validate_retake_optimization.py",
+    "bytes": 3338,
+    "sha256": "99859b99ea89c03aa9be54f682b8c3a71bb0eb6244e1664532d926838b04c446"
+  },
+  {
+    "path": "tools/verify_saved_results.py",
+    "origin": "Publication documentation/verification",
+    "bytes": 3869,
+    "sha256": "62fdc836f7c1f345b38f8cf29ee7d11e6e69fce7d2bbb1815d5665984fabf88e"
+  }
+]

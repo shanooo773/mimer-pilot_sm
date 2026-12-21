@@ -1,0 +1,65 @@
+{
+  "duplicate_impact": {
+    "all_condition_fit_evaluation_overlap_source_paths": 27,
+    "group_size_counts": {
+      "2": 107
+    },
+    "groups_crossing_full_pool_historical_boundary": 4,
+    "groups_crossing_selected_internal_boundary": 0,
+    "groups_touching_selected": 42,
+    "groups_with_multiple_selected": 0,
+    "holdout_selected_evaluation_overlap_sources": 10,
+    "known_id_disagreement_groups": 4,
+    "label_conflict_groups": 0,
+    "missing_identity_groups": 73,
+    "normal_only_fit_evaluation_overlap_source_paths": 14,
+    "selected_evaluation_overlap_groups": 42,
+    "split_combinations": {
+      "development|evaluation": 25,
+      "development|training": 4,
+      "evaluation|training": 48,
+      "training": 30
+    },
+    "total_groups": 107,
+    "training_selected_evaluation_overlap_sources": 32
+  },
+  "evaluation": {
+    "all_names_match_class_counter": true,
+    "images": 7580,
+    "inference_performed": false,
+    "subject_ids_recovered": 0,
+    "used_for_internal_grouping": false
+  },
+  "fit_rows": {
+    "all_conditions": 1182,
+    "normal_only": 394
+  },
+  "generated_jpeg_files": 4110,
+  "corrected_partition_aggregate": {
+    "components": 130,
+    "grouping_uses": "training and development only; same known ID OR exact-pixel hash; transitive components",
+    "limitations": [
+      "Filename and exact-duplicate connectivity does not prove real subject/session independence.",
+      "No evaluation-derived information is used to choose the proposed boundary.",
+      "Duplicates retained within components; no new source paths or classifier changes."
+    ],
+    "moved_pairs": 18,
+    "moved_selected_paths": 12,
+    "objective": "Minimize moved historical selected paths; then closest 40% validation components; lexical tie-break",
+    "partitions": {
+      "holdout": {
+        "components": 52,
+        "filename_ids": 52,
+        "paired_trials": 855,
+        "selected_sources": 570
+      },
+      "training": {
+        "components": 78,
+        "filename_ids": 79,
+        "paired_trials": 1200,
+        "selected_sources": 800
+      }
+    }
+  },
+  "provenance": "Aggregate-only extract from saved historical investigation; proposed partition was later activated as Experiment B in the completed baseline ZIP."
+}

@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "tests_run": 85,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 351.514,
+  "preserved_preexisting_files": 114,
+  "changed_preexisting_files": [],
+  "real_dataset_training_local": false,
+  "torch": "2.16.0+cpu",
+  "cuda_available_locally": false,
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "validation_scope": "Full regression suite; metadata, synthetic image fixtures and tiny CPU CNN/SVM fits only",
+  "cnn_trainable_parameters": 15114,
+  "cnn_conv_linear_macs": 3010752,
+  "checks": [
+    "Input/output dimensions and analytical layer/parameter/MAC accounting",
+    "Exact Phase 3 grayscale/color feature parity and fixed RGB preprocessing",
+    "Normal-only fitting; component-disjoint nested early-stop/OOF calibration/refits",
+    "Training-only class weights, thresholds and median-epoch full-data refit",
+    "Exact epoch interruption/resumption including optimizer and RNG state; completed-stage skipping",
+    "Common warmed CPU batch-one timing and original retake-policy/prediction consistency",
+    "Verified Phase 3 artifact reuse and incompatible-artifact fallback",
+    "End-to-end synthetic CNN worker: training, serialization, CPU inference and metrics",
+    "Incomplete CNN configuration retained; completed configurations recovered",
+    "ZIP checksum integrity and image/data-array exclusion",
+    "Self-contained notebook schema, bundle parity and synthetic Run All",
+    "All previous files byte-identical"
+  ],
+  "limitations": [
+    "CUDA execution unavailable locally: GPU training path remains unmeasured",
+    "No real-data training or measured Phase 4 accuracy/latency claims locally",
+    "Supplied Phase 3 F1 metrics unverified locally; no compatible saved result export present",
+    "GPU/CPU Kaggle runtime ranges are unmeasured planning estimates"
+  ]
+}

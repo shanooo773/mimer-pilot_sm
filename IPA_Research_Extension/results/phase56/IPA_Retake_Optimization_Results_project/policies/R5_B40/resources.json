@@ -1,0 +1,13 @@
+{
+  "latency_scope": "Measured per-capture feature/classifier/quality components summed along policy path + measured cached-policy dispatch; computational estimate, not a fresh end-to-end run. Disk, camera and human delays excluded.",
+  "model_size_bytes": 52432,
+  "policy": "R5_B40",
+  "score_extraction_repeated_for_policy": false,
+  "shared_process_peak_ram": {
+    "peak_method": "getrusage(RUSAGE_SELF).ru_maxrss (converted to bytes)",
+    "peak_rss_bytes": 575725568,
+    "rss_bytes": 413302784
+  },
+  "standalone_policy_size_bytes": 3491,
+  "threads": 2
+}

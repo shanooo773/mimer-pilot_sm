@@ -1,0 +1,26 @@
+{
+  "benchmark_batch_size": 1,
+  "benchmark_device": "cpu",
+  "benchmark_threads": 2,
+  "gpu_peak_training_memory": {
+    "max_allocated_bytes": 128674304,
+    "max_reserved_bytes": 144703488
+  },
+  "memory": {
+    "peak_method": "getrusage(RUSAGE_SELF).ru_maxrss (converted to bytes)",
+    "peak_rss_bytes": 1694588928,
+    "rss_bytes": 1648336896
+  },
+  "model_size_bytes": 92445,
+  "name": "D2_seed43",
+  "reused_historical_training_seconds": null,
+  "reused_model": false,
+  "timing_scope": "perf_counter; batch one; 20 warmups/method by default; disk/camera/human delay excluded; no GPU inference timing used",
+  "trainable_parameters": 15114,
+  "training_components": 78,
+  "training_duration_seconds": 18.764841002000594,
+  "training_samples": 1616,
+  "validation_trials": 855,
+  "warmup_per_method": 20,
+  "worker_elapsed_seconds": 43.39369706799994
+}

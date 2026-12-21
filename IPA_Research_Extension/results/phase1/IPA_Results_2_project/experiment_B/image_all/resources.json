@@ -1,0 +1,33 @@
+{
+  "after_fit_memory": {
+    "peak_method": "getrusage(RUSAGE_SELF).ru_maxrss (converted to bytes)",
+    "peak_rss_bytes": 472989696,
+    "rss_bytes": 258588672
+  },
+  "calibration_seconds": 5.280631525999979,
+  "comparison_limitation": "A and B validate on different samples (873 versus 855 paired trials). Differences cannot be attributed solely to leakage correction: training membership, calibration, CV folds and selected C can also differ. Neither split is a newly pristine independent test or verified subject-independent split.",
+  "configuration": "image_all",
+  "cpu_threads": 2,
+  "evaluation_wall_seconds": 17.263198858000123,
+  "experiment": "B",
+  "feature_extraction_seconds": 10.01202701200009,
+  "feature_matrix_bytes": 566400,
+  "fitted_rows": 1200,
+  "latency_scope": "Original per-trial CPU wall latency, excluding image file reads; original milliseconds rounded to 0.001ms. No warmup; baseline executes before retake.",
+  "logical_cpus": 4,
+  "machine": "x86_64",
+  "memory": {
+    "peak_method": "getrusage(RUSAGE_SELF).ru_maxrss (converted to bytes)",
+    "peak_rss_bytes": 472989696,
+    "rss_bytes": 277131264
+  },
+  "memory_scope": "Fresh worker process OS high-water RSS including imports, calibration, features, fit/CV, evaluation and per-worker plotting; not Python-only allocation.",
+  "model_sha256": "b836c5f4e67c60e706af5b536f63e47c5f49b0278fdfb51ad2d29d193b146046",
+  "model_size_bytes": 3295,
+  "processor": "x86_64",
+  "selected_c": 1.0,
+  "training_cpu_seconds": 0.02785793800000036,
+  "training_duration_scope": "SVM C search (where enabled) plus final scaler/SVM fit; excludes calibration and feature extraction.",
+  "training_duration_seconds": 0.027935926000282052,
+  "worker_wall_seconds": 44.57614493999972
+}

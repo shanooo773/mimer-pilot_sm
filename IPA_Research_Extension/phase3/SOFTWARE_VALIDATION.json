@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "tests_run": 68,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 252.484,
+  "frozen_preexisting_files": 100,
+  "changed_preexisting_files": [],
+  "real_dataset_training_local": false,
+  "validation_scope": "Full repository regression suite; synthetic images, metadata, classifier doubles and tiny synthetic classifier fits only",
+  "phase3_checks": [
+    "F0 exact original descriptor/prediction/score/retake parity",
+    "F0 exact Phase 2 expanded features, ordering, calibration and pairing parity",
+    "F0-F3 dimensions, deterministic descriptors and color preservation",
+    "Normal-only training; no validation components in training; identical folds/thresholds",
+    "StandardScaler fitted inside training CV folds and on final training only",
+    "Verified feature cache reuse/corruption and prior source receipt reuse",
+    "Synthetic worker including metrics, timing, ROC/AUC and model serialization",
+    "Checkpoint interruption/recovery, completed skip, reproduction discrepancy handling",
+    "ZIP excludes raw images and feature arrays",
+    "Self-contained notebook schema, bundle checksums, CPU config and synthetic Run All",
+    "All 100 pre-existing files byte-identical"
+  ],
+  "limitations": [
+    "No real-data Kaggle training or measured real-data Phase 3 results locally",
+    "Saved Phase 2 performance artifacts unavailable locally; supplied rates unverified",
+    "Estimated 45-150 minutes on Kaggle is an unmeasured planning estimate",
+    "Synthetic tests do not establish real-data F0 reproduction or model convergence"
+  ],
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]"
+}

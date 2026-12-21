@@ -1,0 +1,30 @@
+{
+  "status": "saved_phase2_results_unavailable_locally",
+  "supplied_reference": {
+    "training_source_paths": 3200,
+    "classifier_training_samples": 1616,
+    "validation_source_paths": 570,
+    "validation_trials": 855,
+    "before_acer_pct": 31.66,
+    "after_acer_pct": 23.76,
+    "after_balanced_accuracy_pct": 76.24,
+    "after_apcer_pct": 34.59,
+    "after_bpcer_pct": 12.94,
+    "approximate_retake_ms": 9.52,
+    "approximate_model_kb": 18.4
+  },
+  "confirmed_from_frozen_metadata": {
+    "training_source_paths": 3200,
+    "normal_classifier_samples": 1616,
+    "validation_source_paths": 570,
+    "validation_trials": 855
+  },
+  "saved_metrics_verified": false,
+  "notes": "No saved Phase 2 metrics, model, or results ZIP is present in the supplied local project. Runtime compares F0 against supplied rounded values and available extracted B2 results; supplied performance and resource numbers remain unverified.",
+  "evidence": {
+    "phase2\\manifests\\B2_training_sources.csv": "82a4f68bdea62698f4b9ed7e5e55e7b7af86690f2eaec3f8c82c3e4943e3affa",
+    "phase2\\manifests\\scaling_source_counts.csv": "7ad935817df368a1e074e31d780971dc310eb3a2a238e39928f3cb583b5dc933",
+    "phase2\\manifests\\frozen_validation_sources.csv": "d36eb8ac5250424a7d36b964cad95e2884c81b013c3241a081745ab1832b9f9c",
+    "phase2\\manifests\\frozen_validation_trials.csv": "5c6fdbad2939e22ba65b40bdd9c406129b93b4c0c2905a24a98e2be48cdf7f1f"
+  }
+}

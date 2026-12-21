@@ -1,0 +1,3830 @@
+[
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/reference_provenance.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D0/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/reference_provenance.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D1/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/cnn_final.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/model_selection.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/reference_provenance.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/component_selection_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/component_selection_plan.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/decision_calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/final_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_1_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_1_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_1_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_2_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_2_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_2_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_3_refit/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_3_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_3_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/fold_3_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/training/training_oof_predictions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed42/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/cnn_final.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/model_selection.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/reference_provenance.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/component_selection_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/component_selection_plan.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/decision_calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/final_refit/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/final_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_1_refit/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_1_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_1_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_1_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_2_refit/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_2_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_2_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_2_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_3_refit/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_3_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_3_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/fold_3_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/training/training_oof_predictions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed43/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/cnn_final.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/model_selection.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/reference_provenance.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/component_selection_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/component_selection_plan.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/decision_calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/final_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_1_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_1_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_1_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_2_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_2_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_2_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_3_refit/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_3_refit/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_3_selection/epoch_slot_0.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/fold_3_selection/epoch_slot_1.pt",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/training/training_oof_predictions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "D2_seed44/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1_reference_verification.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "frozen_validation_image_hashes.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/classifier_training_samples.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/training_pair_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "paired_prediction_comparison.csv",
+    "reason": "Row-level biometric/source identifiers"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "progress.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "run_context.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/CNN_COMPARISON_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase4/CNN_ARCHITECTURE.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase4/PREEXISTING_FREEZE_SHA256.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase4/REFERENCE_VERIFICATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase4/SOFTWARE_VALIDATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase4/TRAINING_CONFIGURATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/cnn_model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/cnn_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/cnn_training.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/feature_comparison.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/feature_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/notebook_state.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/scaling_protocol.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/scaling_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/training_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "training_configuration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_CNN_Comparison_Results.zip",
+    "location": "project",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B0/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B1/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B2/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "B3/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "frozen_validation_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "progress.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "run_context.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/DATA_SCALING_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/BASELINE_FREEZE_SHA256.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/SOFTWARE_VALIDATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/phase2/manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/notebook_state.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/scaling_protocol.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/scaling_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/training_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results (1).zip",
+    "location": "project",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F0_reproduction_report.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F1/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F2/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/latency_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "F3/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "frozen_validation_image_hashes.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "progress.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "run_context.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/FEATURE_COMPARISON_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase3/FEATURE_CONFIGURATIONS.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase3/PREEXISTING_FREEZE_SHA256.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase3/REFERENCE_VERIFICATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/phase3/SOFTWARE_VALIDATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/feature_comparison.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/feature_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/notebook_state.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/scaling_protocol.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/scaling_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/training_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Feature_Comparison_Results.zip",
+    "location": "project",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "audit_cache.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "audit_reuse.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "bundled_source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "dataset_inventory.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_all/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_all/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_all/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_all/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_all/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_normal/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_normal/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_normal/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_normal/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/block_normal/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/image_all/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/image_all/inner_cv_not_used.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/image_all/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/image_all/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/image_all/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/paired_partition.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_A/protocol.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_all/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_all/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_all/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_all/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_all/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_normal/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_normal/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_normal/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_normal/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/block_normal/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/image_all/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/image_all/inner_cv_not_used.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/image_all/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/image_all/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/image_all/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/paired_partition.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "experiment_B/protocol.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "frozen_selected_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "integrity_report.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "preparation.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "protocol_compatibility.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "requested_config.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "resume_signature.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "run_status.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/KAGGLE_BASELINE_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/reference_metrics/lcc_fasd.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/reference_metrics/lcc_fasd_clean_train.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/reference_metrics/lcc_fasd_image.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/notebook_state.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/training_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "training_context.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (2).zip",
+    "location": "project",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "cached_development_scores_quality.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "capture_cache_report.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "classifier/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "classifier/color_lbp.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "classifier/original_quality_thresholds.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "classifier/provenance.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "completed_run.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "frozen_policy_configuration/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "frozen_policy_configuration/policies.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "frozen_validation_image_hashes.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "manifests/classifier_training_samples.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "manifests/training_pair_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "per_trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R0/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R0/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R0/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R1/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R1/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R1/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R2/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R2/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R2/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B20/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B20/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B20/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B30/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B30/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B30/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B40/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B40/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B40/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B50/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B50/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B50/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B70/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B70/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R3_B70/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B20/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B20/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B20/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B30/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B30/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B30/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B40/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B40/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B40/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B50/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B50/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B50/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B70/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B70/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R4_B70/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B20/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B20/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B20/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B30/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B30/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B30/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B40/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B40/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B40/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B50/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B50/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B50/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B70/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B70/standalone_policy.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policies/R5_B70/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "policy_freeze_record.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "reference_reproduction.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "run_context.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/RETAKE_OPTIMIZATION_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase2/manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase56/PREDEFINED_SEARCH.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase56/PREEXISTING_FREEZE_SHA256.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase56/QUALITY_FEATURE_SPECIFICATIONS.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase56/REFERENCE_VERIFICATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/phase56/SOFTWARE_VALIDATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/cnn_model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/cnn_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/cnn_training.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/feature_comparison.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/feature_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/notebook_state.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/retake_policy.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/retake_quality.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/retake_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/scaling_protocol.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/scaling_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/training_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_1/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_1/fit_record.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_1/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_1/oof_color_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_1/scores.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_2/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_2/fit_record.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_2/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_2/oof_color_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_2/scores.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_3/cache_complete.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_3/fit_record.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_3/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_3/oof_color_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/fold_3/scores.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/outer_component_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "training_oof/training_oof_capture_scores.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Retake_Optimization_Results.zip",
+    "location": "project",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B0/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B1/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B2/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/calibration.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/inner_cv_membership.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/replay_svm.joblib",
+    "reason": "Trained model/checkpoint or feature data: redistribution rights unresolved; possible retained training features"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/training_pair_sources.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/trial_decisions.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "B3/worker.log",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "execution_progress.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "frozen_validation_trials.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "progress.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "run_context.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/DATA_SCALING_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/BASELINE_FREEZE_SHA256.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/SOFTWARE_VALIDATION.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/B0_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/B1_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/B2_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/B3_training_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/eligibility_report.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/frozen_validation_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/frozen_validation_trials.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/historical_pair_trace.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/planning_evidence.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/pool_eligibility.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/phase2/manifests/scaling_source_counts.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/notebook_state.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/scaling_protocol.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/scaling_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/training_runtime.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Data_Scaling_Results.zip",
+    "location": "downloads",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "bundled_source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "dataset_inventory.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "integrity_report.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "protocol_compatibility.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "requested_config.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/KAGGLE_BASELINE_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/protocols/lcc_baseline_v1.json",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/protocols/lcc_baseline_v1_holdout_keys.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/protocols/lcc_baseline_v1_sources.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/reference_metrics/lcc_fasd.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/reference_metrics/lcc_fasd_clean_train.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/reference_metrics/lcc_fasd_image.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/dataset_audit.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/historical_trace.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/paired_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results (1).zip",
+    "location": "downloads",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "bundled_source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "dataset_inventory.csv",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "integrity_report.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "requested_config.json",
+    "reason": "Not an approved aggregate public artifact; retained locally for review"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/KAGGLE_BASELINE_README.md",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/main.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/reference_metrics/lcc_fasd.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/reference_metrics/lcc_fasd_clean_train.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/reference_metrics/lcc_fasd_image.csv",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/requirements.txt",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/__init__.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/evaluate.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/features.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/generate_sample_data.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/kaggle_baseline.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/model.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/prepare_lcc_fasd.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source/src/webcam_demo.py",
+    "reason": "Embedded source snapshot or private source manifest (public source supplied separately)"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "source_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  },
+  {
+    "archive": "IPA_Results.zip",
+    "location": "downloads",
+    "member": "artifact_sha256.json",
+    "reason": "Per-person/per-trial provenance, biometric hashes, cache or temporary execution evidence"
+  }
+]

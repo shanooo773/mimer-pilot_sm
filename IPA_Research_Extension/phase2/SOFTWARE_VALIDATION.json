@@ -1,0 +1,68 @@
+{
+  "phase": "Phase 2: Dataset Utilization and Training Data Scaling",
+  "validation_date": "2026-12-21",
+  "timezone": "Asia/Karachi",
+  "test_command": "python -B -m unittest discover -s tests -v",
+  "tests_passed": 53,
+  "tests_failed": 0,
+  "phase2_tests": 13,
+  "existing_baseline_tests": 40,
+  "test_duration_seconds": 161.138,
+  "environment": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "preservation": {
+    "tracked_original_files": 81,
+    "changed_files": [],
+    "freeze_manifest": "phase2/BASELINE_FREEZE_SHA256.json",
+    "scope": "Locally present baseline source, notebook, reports and historical artifacts. No Kaggle-hosted artifact was modified."
+  },
+  "checks": {
+    "eligibility": "6625 training source paths = 972 genuine + 5653 spoof; validation components excluded transitively",
+    "nested_sizes": [
+      800,
+      1600,
+      3200,
+      6625
+    ],
+    "frozen_validation_sources": 570,
+    "frozen_validation_trials": 855,
+    "frozen_pair_parity": "Original preparation byte-for-byte JPEG parity and identical row order on synthetic fixtures",
+    "preprocessing": "User-confirmed pre_cropped=True; same completed B preprocessing; Haar remains bypassed",
+    "features": "Original 531-dimensional float64 block LBP; synthetic feature arrays exactly match original extraction",
+    "calibration": "Cached-quality percentile arithmetic exactly matches original image-based thresholds on fixtures",
+    "training": "Normal initial images only; original component-aware GroupKFold/C grid; all fitting mocked in software tests",
+    "inference": "Original complete image-based prediction/retake methods used; validation is not used for hyperparameter selection",
+    "caching": "Verified source receipts, image and feature caches tested; corrupt features invalidate cache",
+    "recovery": "Simulated B1 failure resumes B1/B2/B3 without repeating B0; all-complete rerun dispatches no worker",
+    "uncertainty": "Identical cluster resampling across sizes; identical predictions have exactly zero paired-difference intervals",
+    "notebook": "Schema, syntax, bundle/source checksums, CPU settings and full synthetic-dispatch execution passed",
+    "official_evaluation": "No official evaluation scoring; evaluation images do not enter source/component graph",
+    "licensing": "Unknown mirror license informational only; no authorization gate"
+  },
+  "metadata_provenance": "Verified saved inventory and historical trace; no image-level LCC-FASD audit was repeated locally.",
+  "real_dataset_training_performed": false,
+  "real_phase2_models_or_performance_generated": false,
+  "expected_normal_classifier_samples": [
+    400,
+    818,
+    1616,
+    3325
+  ],
+  "estimated_kaggle_minutes": [
+    30,
+    90
+  ],
+  "estimate_is_measured": false,
+  "limitations": [
+    "Same 78 training components at all levels: more frames, not more identities.",
+    "B3 has 6625 paths but 6610 distinct decoded images; natural within-component repeats retained.",
+    "Genuine source pool exhausted at 972; class composition changes at larger levels.",
+    "Uncapped additional pairing uses ceil(n/2); odd additions can reuse a same-ID/class endpoint; B0 and validation remain fixed.",
+    "Expanded additional pair orientation/degradation draws can vary with source size, so quantity is not the only changed factor.",
+    "Bootstrap intervals are conditional on fitted models and a reused development holdout; no biometric independence or training-seed uncertainty claim.",
+    "Real trained model artifacts, measured metrics and learning curves are generated on Kaggle, not fabricated locally."
+  ],
+  "output_zip": "/kaggle/working/IPA_Data_Scaling_Results.zip"
+}

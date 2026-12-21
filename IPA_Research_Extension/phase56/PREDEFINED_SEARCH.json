@@ -1,0 +1,35 @@
+{
+  "search": {
+    "budgets": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.7
+    ],
+    "quality_weights": [
+      0.5,
+      0.75
+    ],
+    "budget_offsets": [
+      -0.02,
+      0.0,
+      0.02
+    ],
+    "reliability_quality_quantiles": [
+      0.9,
+      0.95
+    ],
+    "reliability_margin_quantiles": [
+      0.05,
+      0.1
+    ],
+    "security_guard_apcer_increase_pp": 0.0,
+    "budget_tolerance_pp": 2.0
+  },
+  "candidates": 165,
+  "frozen_policies": 18,
+  "seed": 42,
+  "training_only": true,
+  "official_evaluation": false
+}

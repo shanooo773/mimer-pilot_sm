@@ -1,0 +1,9 @@
+condition,method,auc
+normal_light,Baseline (No Retake),0.8001088246933123
+normal_light,One Optional Retake,0.8013454689354966
+dim_light,Baseline (No Retake),0.64196675900277
+dim_light,One Optional Retake,0.7794321329639889
+mild_blur,Baseline (No Retake),0.7544024535021765
+mild_blur,One Optional Retake,0.8016917293233083
+overall,Baseline (No Retake),0.6947027656861452
+overall,One Optional Retake,0.7932495712966626

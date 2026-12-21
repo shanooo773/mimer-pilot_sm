@@ -1,0 +1,1 @@
+A and B validate on different samples (873 versus 855 paired trials). Differences cannot be attributed solely to leakage correction: training membership, calibration, CV folds and selected C can also differ. Neither split is a newly pristine independent test or verified subject-independent split.

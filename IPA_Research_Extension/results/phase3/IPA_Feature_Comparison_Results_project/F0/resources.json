@@ -1,0 +1,23 @@
+{
+  "classifier_training_components": 78,
+  "classifier_training_samples": 1616,
+  "configuration": "F0",
+  "cpu_threads": 2,
+  "dimensions": 531,
+  "feature_matrix_bytes": 6864768,
+  "identity_components": 78,
+  "latency_scope": "No disk I/O or warmup; feature=descriptor only; classifier=scaler+decision_function+predict; complete=preprocessing+quality+descriptor+classifier; retake includes initial quality and selected final frame, not acquisition delay",
+  "memory": {
+    "peak_method": "getrusage(RUSAGE_SELF).ru_maxrss (converted to bytes)",
+    "peak_rss_bytes": 804085760,
+    "rss_bytes": 319045632
+  },
+  "model_size_bytes": 18448,
+  "official_evaluation": false,
+  "pre_cropped": true,
+  "preparation_and_cache_seconds": 199.80292248399928,
+  "selected_c": 0.001,
+  "source_images": 3200,
+  "training_duration_seconds": 11.851823005999904,
+  "worker_wall_seconds": 234.5047896899996
+}

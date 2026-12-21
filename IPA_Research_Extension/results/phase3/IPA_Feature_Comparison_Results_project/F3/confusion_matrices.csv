@@ -1,0 +1,9 @@
+condition,method,tn_live_correct,fp_live_rejected,fn_spoof_accepted,tp_spoof_rejected
+normal_light,Baseline (No Retake),128,24,53,80
+normal_light,One Optional Retake,128,24,50,83
+dim_light,Baseline (No Retake),150,2,119,14
+dim_light,One Optional Retake,131,21,61,72
+mild_blur,Baseline (No Retake),105,47,38,95
+mild_blur,One Optional Retake,122,30,45,88
+overall,Baseline (No Retake),383,73,210,189
+overall,One Optional Retake,381,75,156,243

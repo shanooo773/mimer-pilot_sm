@@ -1,0 +1,10 @@
+{
+  "cache_dir": "/kaggle/working/ipa_data_scaling/cache",
+  "context": "7ba1c4b12f09c1784bae5a8ec8e2f2defa3d8820e5c13b3631e0459504d64308",
+  "dataset_root": "/kaggle/input/datasets/faber24/lcc-fasd/LCC_FASD",
+  "final_evaluation": false,
+  "frozen_pairs": "/kaggle/working/ipa_data_scaling/cache/frozen_B_7ba1c4b12f09c178",
+  "level": "B1",
+  "output_dir": "/kaggle/working/ipa_data_scaling/runs/20261221T151549Z_356e1583/B1",
+  "plan_dir": "/kaggle/working/ipa_data_scaling/scaling_source_euo3049a/phase2/manifests"
+}

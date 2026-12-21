@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "python_files_compiled": 42,
+  "notebooks_parsed_and_decoded": 5,
+  "largest_file_bytes": 525121,
+  "training_performed": false,
+  "regression_suite_rerun": false,
+  "reason": "User requested no further training; original suite includes model fitting",
+  "checks": [
+    "Decoded bundles exclude private manifests and actual linked identity strings",
+    "No trained model or raw image/ZIP artifacts",
+    "Credential-pattern review passed; package names and schema fields reviewed",
+    "All files smaller than 50 MiB",
+    "Saved headline result arithmetic verified separately",
+    "Private-manifest linked-row selection equals original validator",
+    "Existing tracked repository files unchanged; staging limited to contribution"
+  ],
+  "prior_software_reports": "Preserved phase*/SOFTWARE_VALIDATION.json; historical evidence, not rerun here"
+}

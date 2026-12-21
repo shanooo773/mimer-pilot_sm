@@ -1,0 +1,23 @@
+{
+  "defaults": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "maximum_epochs": 50,
+    "patience": 8,
+    "folds": 3,
+    "inner_stop_fraction": 0.2,
+    "split_seed": 42,
+    "export_every_epochs": 5
+  },
+  "primary_seed": 42,
+  "optional_seeds": [
+    43,
+    44
+  ],
+  "pretrained": false,
+  "augmentation": false,
+  "official_evaluation": false,
+  "quality_policy": "Original B2 training-only calibrated grayscale brightness and Laplacian variance"
+}

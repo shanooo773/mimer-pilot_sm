@@ -1,0 +1,36 @@
+{
+  "configurations": {
+    "F0": {
+      "name": "Original grayscale spatial LBP",
+      "dimensions": 531,
+      "normalization": "Original per-cell L1 histograms; unchanged"
+    },
+    "F1": {
+      "name": "YCbCr spatial LBP",
+      "dimensions": 1593,
+      "normalization": "Original per-cell L1; each channel L2 normalized; concatenated / sqrt(3)"
+    },
+    "F2": {
+      "name": "HOG",
+      "dimensions": 8100,
+      "normalization": "9 bins, 8x8 pixels/cell, 2x2 cells/block, L2-Hys, transform_sqrt=False"
+    },
+    "F3": {
+      "name": "Grayscale LBP + HOG",
+      "dimensions": 8631,
+      "normalization": "Independently L2-normalize original LBP and HOG; concatenate / sqrt(2)"
+    }
+  },
+  "c_grid": [
+    0.001,
+    0.005,
+    0.02,
+    0.1,
+    1.0
+  ],
+  "seed": 42,
+  "cpu_threads": 2,
+  "pre_cropped": true,
+  "normal_only": true,
+  "official_evaluation": false
+}
